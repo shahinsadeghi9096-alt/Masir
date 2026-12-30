@@ -1,139 +1,2155 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>مسیر | راهنمای دیجیتال آینده شغلی</title>
-<style>
-:root{--bg:#f4f8fb;--panel:#ffffff;--panel2:#e8f2f8;--text:#172b3a;--muted:#52697a;--accent:#16b89a;--blue:#4b88e8;--border:#d5e3ec}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0,#dceef8 0,transparent 45%),var(--bg);color:var(--text);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.8}
-header{padding:28px max(5vw,20px);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--border)}
-.brand{display:flex;gap:12px;align-items:center}.logo{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--accent),var(--blue));color:#ffffff;display:grid;place-items:center;font-weight:900;font-size:24px}.brand h1{margin:0;font-size:24px}.brand small{color:var(--muted)}
-nav{display:flex;gap:8px;flex-wrap:wrap}button,.btn{background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:12px;padding:10px 15px;cursor:pointer;font:inherit}button:hover,.btn:hover{border-color:var(--accent)}button.primary{background:var(--accent);color:#ffffff;font-weight:bold;border:0}
-main{max-width:1200px;margin:auto;padding:25px 18px}.hero{padding:30px;background:linear-gradient(120deg,#e2f4f2,#e5efff);border:1px solid var(--border);border-radius:24px;margin-bottom:22px}.hero h2{font-size:30px;margin:0 0 8px}.hero p{color:var(--muted);max-width:780px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:22px}.stat{background:#f0f7fb;border:1px solid var(--border);padding:14px;border-radius:15px}.stat strong{font-size:25px;color:var(--accent);display:block}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.tab.active{background:var(--accent);color:#ffffff;font-weight:bold}
-.panel{background:var(--panel);border:1px solid var(--border);padding:22px;border-radius:20px;margin-bottom:20px}.panel h2,.panel h3{margin-top:0}
-input,select,textarea{background:#ffffff;color:var(--text);border:1px solid var(--border);border-radius:12px;padding:12px;font:inherit;width:100%;margin:5px 0 12px}label{color:var(--muted);font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.card{background:#f7fbfd;border:1px solid var(--border);border-radius:16px;padding:17px}.card h3{margin:0 0 5px}.card p{color:var(--muted);margin:5px 0}.tag{display:inline-block;border:1px solid #36516e;color:var(--accent);border-radius:30px;padding:2px 10px;font-size:12px;margin:3px}
-.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.detail{border-top:1px solid var(--border);margin-top:12px;padding-top:12px}.hidden{display:none}.notice{color:var(--muted);font-size:13px}.source a{color:var(--accent);word-break:break-word}.quiz-options{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 18px}.quiz-options label{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;background:var(--panel2);border:1px solid var(--border);border-radius:10px;cursor:pointer}.quizq{padding:12px;border-bottom:1px solid var(--border)}.quizq label{display:block;margin:6px 0;cursor:pointer}.footer{text-align:center;color:var(--muted);padding:25px}
-@media(max-width:600px){header{padding:18px}nav button{flex:1;min-width:100px}main{padding:14px 10px}.hero{padding:20px}.hero h2{font-size:24px}.panel{padding:16px}.row>*{min-width:100%}}\n</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مسیر | راهنمای دیجیتال مشاغل و انتخاب رشته</title>
+  <link rel="icon" type="image/webp" href="masir-logo.webp">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --primary: #0D7377;
+  --primary-dark: #095456;
+  --primary-light: #14A3A8;
+  --accent: #22c55e;
+  --bg: #f0f9f9;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --text-secondary: #64748b;
+  --border: #e2e8f0;
+  --shadow: 0 4px 24px rgba(13, 115, 119, 0.08);
+  --shadow-lg: 0 12px 40px rgba(13, 115, 119, 0.12);
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Vazirmatn', Tahoma, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.header {
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.logo-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.logo-text strong {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1.2;
+}
+
+.logo-text span {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.nav {
+  display: flex;
+  gap: 4px;
+}
+
+.nav button {
+  background: none;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav button:hover {
+  background: rgba(13,115,119,0.08);
+  color: var(--primary);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: var(--primary);
+}
+
+.mobile-nav {
+  display: none;
+  flex-direction: column;
+  background: white;
+  border-bottom: 1px solid var(--border);
+  padding: 8px;
+}
+
+.mobile-nav.open { display: flex; }
+
+.mobile-nav button {
+  background: none;
+  border: none;
+  padding: 14px 16px;
+  text-align: right;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.mobile-nav button:hover {
+  background: rgba(13,115,119,0.06);
+}
+
+/* Sections */
+.section {
+  display: none;
+  padding: 0 0 80px;
+  min-height: calc(100vh - 140px);
+  animation: fadeIn 0.35s ease;
+}
+
+.section.active { display: block; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.section-header {
+  padding-top: 48px;
+  margin-bottom: 32px;
+}
+
+.section-header h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 8px;
+}
+
+.section-desc {
+  color: var(--text-secondary);
+  font-size: 16px;
+  max-width: 640px;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  padding: 80px 0 70px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #0D7377 0%, #0f766e 40%, #14A3A8 100%);
+  color: white;
+  text-align: center;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(255,255,255,0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255,255,255,0.06) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+.hero-content { position: relative; z-index: 1; }
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+  padding: 6px 16px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.hero h1 span {
+  background: linear-gradient(90deg, #86efac, #a7f3d0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-desc {
+  font-size: 17px;
+  opacity: 0.92;
+  max-width: 560px;
+  margin: 0 auto 32px;
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.stat span {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-lg {
+  padding: 14px 28px;
+  font-size: 16px;
+}
+
+.btn-primary {
+  background: white;
+  color: var(--primary-dark);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.btn-glass {
+  background: rgba(255,255,255,0.12);
+  color: white;
+  border: 1.5px solid rgba(255,255,255,0.35);
+  backdrop-filter: blur(8px);
+}
+
+.btn-glass:hover {
+  background: rgba(255,255,255,0.22);
+}
+
+.btn-outline-dark {
+  background: transparent;
+  border: 1.5px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.btn-outline-dark:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.btn-back {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin: 32px 0 20px;
+  padding: 6px 0;
+}
+
+.btn-back:hover { text-decoration: underline; }
+
+/* Features */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin: -40px 0 56px;
+  position: relative;
+  z-index: 2;
+}
+
+.feature-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  cursor: pointer;
+  transition: all 0.25s;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-light);
+}
+
+.feature-icon {
+  font-size: 36px;
+  margin-bottom: 14px;
+}
+
+.feature-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--primary-dark);
+}
+
+.feature-card p {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Search */
+.search-section {
+  margin-bottom: 20px;
+}
+
+.search-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  max-width: 560px;
+  margin: 0 auto 16px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  background: white;
+  transition: border-color 0.2s;
+}
+
+.search-box input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(13,115,119,0.12);
+}
+
+.search-box button {
+  padding: 14px 24px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-box button:hover {
+  background: var(--primary-dark);
+}
+
+.search-results {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.search-item {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s;
+}
+
+.search-item:hover {
+  border-color: var(--primary-light);
+  background: #f0fdfa;
+}
+
+.search-item span {
+  font-size: 12px;
+  color: var(--primary);
+  background: rgba(13,115,119,0.1);
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.filter-btn {
+  padding: 8px 18px;
+  border: 1.5px solid var(--border);
+  background: white;
+  border-radius: 100px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: var(--text-secondary);
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+/* Cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  cursor: pointer;
+  transition: all 0.25s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--primary);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: transparent;
+}
+
+.card:hover::before { opacity: 1; }
+
+.card-category {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  background: rgba(13,115,119,0.1);
+  color: var(--primary);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.card p {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Job Detail */
+.job-header {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+}
+
+.job-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 10px;
+}
+
+.job-header > p {
+  color: var(--text-secondary);
+  font-size: 15px;
+}
+
+.job-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.job-meta span {
+  background: rgba(13,115,119,0.08);
+  color: var(--primary);
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.detail-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.detail-card.full { grid-column: 1 / -1; }
+
+.detail-card h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgba(13,115,119,0.1);
+}
+
+.detail-card ul {
+  padding-right: 18px;
+}
+
+.detail-card li {
+  margin-bottom: 7px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.detail-card p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* Roadmap */
+.roadmap {
+  background: linear-gradient(135deg, #f0fdfa 0%, white 100%);
+  border: 1px solid #99f6e4;
+  border-radius: var(--radius);
+  padding: 32px;
+  margin-top: 8px;
+}
+
+.roadmap h3 {
+  color: var(--primary-dark);
+  margin-bottom: 24px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.roadmap-step {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.roadmap-step::before {
+  content: '';
+  position: absolute;
+  right: 17px;
+  top: 36px;
+  bottom: -20px;
+  width: 2px;
+  background: #99f6e4;
+}
+
+.roadmap-step:last-child::before { display: none; }
+
+.step-num {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+  z-index: 1;
+  box-shadow: 0 4px 12px rgba(13,115,119,0.25);
+}
+
+.step-content h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.step-content p {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+}
+
+/* Quiz */
+.quiz-intro {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 48px 40px;
+  text-align: center;
+  max-width: 480px;
+  margin: 0 auto;
+  box-shadow: var(--shadow);
+}
+
+.quiz-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.quiz-intro h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+}
+
+.quiz-intro p {
+  color: var(--text-secondary);
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
+.quiz-progress { margin-bottom: 24px; }
+
+.progress-bar {
+  height: 8px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+#progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--primary-light));
+  width: 0%;
+  transition: width 0.35s ease;
+  border-radius: 4px;
+}
+
+#progressText {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.question-box {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+}
+
+.question-box h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  text-align: right;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  background: white;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.option:hover {
+  border-color: var(--primary-light);
+  background: #f0fdfa;
+}
+
+.option.selected {
+  border-color: var(--primary);
+  background: rgba(13,115,119,0.08);
+  color: var(--primary-dark);
+  font-weight: 600;
+}
+
+.quiz-nav {
+  display: flex;
+  justify-content: space-between;
+  max-width: 100%;
+}
+
+#quizResult {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 36px;
+  max-width: 640px;
+  margin: 0 auto;
+  box-shadow: var(--shadow);
+}
+
+.result-domains {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.domain-card {
+  background: #f0fdfa;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #99f6e4;
+}
+
+.domain-card strong {
+  color: var(--primary-dark);
+  font-size: 15px;
+}
+
+.score-bar {
+  width: 110px;
+  height: 8px;
+  background: #ccfbf1;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--primary-light));
+  border-radius: 4px;
+}
+
+/* Compare */
+.compare-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-end;
+  margin-bottom: 28px;
+  background: white;
+  padding: 28px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.compare-select {
+  flex: 1;
+  min-width: 200px;
+}
+
+.compare-select label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: var(--text-secondary);
+}
+
+.compare-select select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  background: white;
+  outline: none;
+}
+
+.compare-select select:focus {
+  border-color: var(--primary);
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 14px 18px;
+  text-align: right;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.compare-table th {
+  background: #f0fdfa;
+  color: var(--primary-dark);
+  font-weight: 600;
+}
+
+.compare-table tr:last-child td { border-bottom: none; }
+
+/* About */
+.about-content {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 40px;
+  max-width: 760px;
+  box-shadow: var(--shadow);
+}
+
+.about-logo {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.about-content h3 {
+  color: var(--primary);
+  margin: 28px 0 10px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.about-content ul {
+  padding-right: 20px;
+}
+
+.about-content li {
+  margin-bottom: 6px;
+  font-size: 14.5px;
+}
+
+.about-content p {
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+/* Footer */
+.footer {
+  background: #0f172a;
+  color: rgba(255,255,255,0.75);
+  padding: 40px 0;
+  text-align: center;
+  font-size: 13.5px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.footer-brand span {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+}
+
+.footer-note {
+  margin-top: 10px;
+  opacity: 0.55;
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav { display: none; }
+  .menu-toggle { display: block; }
+  .hero h1 { font-size: 28px; }
+  .hero { padding: 56px 0 50px; }
+  .features { margin-top: -30px; }
+  .detail-grid { grid-template-columns: 1fr; }
+  .compare-controls { flex-direction: column; }
+  .hero-stats { gap: 28px; }
+  .section-header h2 { font-size: 24px; }
+}
+
+  </style>
 </head>
 <body>
-<header><div class="brand"><div class="logo">م</div><div><h1>مسیر | MASIR</h1><small>راهنمای دیجیتال شناخت رشته و آینده شغلی</small></div></div>
-<nav><button onclick="show('home')">خانه</button><button onclick="show('jobs')">مشاغل</button><button onclick="show('fields')">رشته‌ها</button><button onclick="show('quiz')">علاقه‌سنجی</button><button onclick="show('compare')">مقایسه</button><button onclick="show('sources')">منابع</button></nav></header>
-<main>
-<section id="home">
-<div class="hero"><h2>آینده‌ات را آگاهانه انتخاب کن.</h2><p>مشاغل را بشناس، مسیر یادگیری را بررسی کن، رشته‌ها را مقایسه کن و با شناخت بهتر از علاقه‌هایت برای آینده تصمیم بگیر. این راهنما جای مشاوره تخصصی را نمی‌گیرد؛ نقطه شروع تحقیق و خودشناسی است.</p>
-<div class="row"><button class="primary" onclick="show('quiz')">شروع علاقه‌سنجی</button><button onclick="show('jobs')">جست‌وجوی شغل</button></div>
-<div class="stats"><div class="stat"><strong id="jobCount">—</strong>نمونه شغل</div><div class="stat"><strong id="fieldCount">—</strong>رشته تحصیلی</div><div class="stat"><strong>۶</strong>حوزه علاقه</div><div class="stat"><strong>۱۰۰٪</strong>قابل گسترش</div></div></div>
-<div class="panel"><h2>چطور از مسیر استفاده کنیم؟</h2><div class="grid"><div class="card"><h3>۱. شناخت</h3><p>شرح وظایف و محیط کار مشاغل را بررسی کن.</p></div><div class="card"><h3>۲. یادگیری</h3><p>مهارت‌ها، رشته‌ها، ابزارها و منابع آغاز را پیدا کن.</p></div><div class="card"><h3>۳. مقایسه</h3><p>دو شغل یا رشته را کنار هم ببین و تفاوت‌ها را بررسی کن.</p></div><div class="card"><h3>۴. اقدام</h3><p>یک مسیر یادگیری واقع‌بینانه و مرحله‌ای تنظیم کن.</p></div></div></div></section>
-<section id="jobs" class="hidden"><div class="panel"><h2>بانک مشاغل</h2><input id="jobSearch" placeholder="نام شغل، مهارت یا حوزه را جست‌وجو کن…" oninput="renderJobs()"><select id="jobCat" onchange="renderJobs()"><option value="">همه حوزه‌ها</option></select><div id="jobCards" class="grid"></div></div></section>
-<section id="fields" class="hidden"><div class="panel"><h2>بانک رشته‌های تحصیلی</h2><input id="fieldSearch" placeholder="جست‌وجوی رشته…" oninput="renderFields()"><div id="fieldCards" class="grid"></div></div></section>
-<section id="quiz" class="hidden"><div class="panel"><h2>آزمون شناخت علاقه‌ها</h2><p class="notice">برای هر گزاره، میزان علاقه‌ات را با یکی از گزینه‌های نوشتاری مشخص کن. نتیجه فقط پیشنهاد حوزه‌های بررسی بیشتر است و رشته یا شغل را قطعی تعیین نمی‌کند.</p><div id="quizBody"></div><button class="primary" onclick="scoreQuiz()">نمایش پیشنهادها</button><div id="quizResult"></div></div></section>
-<section id="compare" class="hidden"><div class="panel"><h2>مقایسه شغل‌ها</h2><div class="row"><select id="cmpA"></select><select id="cmpB"></select></div><button class="primary" onclick="compareJobs()">مقایسه</button><div id="cmpResult"></div><hr><h2>مقایسه رشته‌ها</h2><div class="row"><select id="cmpF1"></select><select id="cmpF2"></select></div><button onclick="compareFields()">مقایسه رشته‌ها</button><div id="cmpFResult"></div></div></section>
-<section id="sources" class="hidden"><div class="panel"><h2>منابع پیشنهادی برای پژوهش</h2><p>برای اطلاعات بازار کار ایران، داده‌های محلی و تاریخ بررسی را در گزارش نهایی اضافه کنید. منابع بین‌المللی زیر برای شرح وظایف، مهارت‌ها و روندهای عمومی مفیدند؛ لزوماً وضعیت بازار ایران را نشان نمی‌دهند.</p><ul class="source">
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.onetonline.org/">O*NET OnLine</a> — وظایف، مهارت‌ها، ابزارها و ویژگی‌های شغلی (ایالات متحده).</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.bls.gov/ooh/">U.S. Bureau of Labor Statistics – Occupational Outlook Handbook</a> — اطلاعات شغل و چشم‌انداز (ایالات متحده).</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.careeronestop.org/">CareerOneStop</a> — مسیرهای شغلی و ابزارهای جست‌وجو (ایالات متحده).</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.weforum.org/reports/">World Economic Forum – Reports</a> — گزارش‌های جهانی مهارت‌ها و روندهای آینده.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.unesco.org/">UNESCO</a> — منابع آموزشی و فناوری/آموزش.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/jobs/">LinkedIn Jobs</a> — بررسی آگهی‌های واقعی؛ نمونه‌ها را با تاریخ و منطقه ثبت کنید.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://jobinja.ir/">جابینجا</a> — نمونه آگهی‌های بازار کار ایران.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.irantalent.com/">ایران‌تلنت</a> — آگهی‌ها و اطلاعات بازار کار ایران.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.karboom.io/">کاربوم</a> — منابع شغلی و مسیرهای توسعه.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.medu.gov.ir/">وزارت آموزش و پرورش</a> — اطلاعات رسمی آموزشی.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.mcls.gov.ir/">وزارت تعاون، کار و رفاه اجتماعی</a> — سیاست‌ها و اطلاعات رسمی حوزه کار.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.irantvto.ir/">سازمان آموزش فنی و حرفه‌ای کشور</a> — آموزش‌های مهارتی و گواهی‌های حرفه‌ای.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://irandataportal.syr.edu/training-and-occupation/">Iran Data Portal – Training and Occupation</a> — متن قانون کار و آموزش شغلی.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.sanjesh.org/">سازمان سنجش آموزش کشور</a> — اطلاعات رسمی پذیرش و آزمون‌ها.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/">Coursera</a> — دوره‌های آموزشی (برخی رایگان، برخی پولی).</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.edx.org/">edX</a> — دوره‌های آموزشی.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://developer.mozilla.org/">MDN Web Docs</a> — آموزش وب.</li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.freecodecamp.org/">freeCodeCamp</a> — آموزش و تمرین برنامه‌نویسی رایگان.</li>
-</ul><p class="notice">در مستند: برای هر ادعا (به‌خصوص درآمد، استخدام و رشد بازار) منبع، تاریخ دسترسی، منطقه جغرافیایی و نوع داده را ثبت کنید. درآمد قطعی یا تضمین استخدام ارائه نکنید.</p></div></section>
-</main><div class="footer">مسیر — شناخت بیشتر، انتخاب آگاهانه‌تر · نسخه بررسی‌شده ۹ دسامبر ۲۰۲۶</div>
-<script>
-const jobs=[
-["برنامه‌نویس نرم‌افزار","فناوری","طراحی، توسعه، آزمون و نگهداری نرم‌افزار.","علوم کامپیوتر، مهندسی نرم‌افزار، مسیر مهارت‌محور","حل مسئله، کدنویسی، همکاری، آزمون","VS Code، Git، زبان‌های برنامه‌نویسی","پروژه‌های نمونه، آموزش، تمرین، کارآموزی؛ مدرک در همه موقعیت‌ها الزام یکسان ندارد.","شرکت‌ها، تیم‌های محصول، پروژه مستقل؛ رقابت و تغییر فناوری","امکان دورکاری/مستقل بسته به تجربه و قرارداد","مبتدی ← پروژه‌محور ← توسعه‌دهنده ← تخصص/سرپرستی","O*NET; BLS; MDN; freeCodeCamp"],
-["طراح گرافیک","هنر و رسانه","ساخت تصویر و طرح برای ارتباط بصری و تبلیغات.","گرافیک، هنر، مسیر نمونه‌کار","ترکیب‌بندی، رنگ، تایپوگرافی، ارتباط","Photoshop، Illustrator، ابزارهای جایگزین","تمرین طراحی، نمونه‌کار، دریافت بازخورد","استودیو، تبلیغات، چاپ، برندها","فریلنس ممکن؛ قرارداد و حقوق آثار مهم","کارآموز ← طراح ← طراح ارشد/مدیر هنری","O*NET; BLS"],
-["متخصص امنیت سایبری","فناوری","کمک به محافظت از سامانه‌ها و داده‌ها.","کامپیوتر، فناوری اطلاعات، شبکه","شبکه، تحلیل، اصول امنیت، اخلاق حرفه‌ای","ابزارهای دفاعی، سیستم‌عامل، SIEM","پایه شبکه و سیستم، آزمایشگاه آموزشی قانونی، گواهی اختیاری","سازمان‌ها، تیم امنیت، خدمات فناوری","دورکاری گاهی؛ مسئولیت و یادگیری مداوم","پشتیبانی/شبکه ← امنیت ← تخصص","O*NET; BLS"],
-["کارشناس هوش مصنوعی","فناوری و پژوهش","ساخت یا ارزیابی سامانه‌های هوشمند.","علوم کامپیوتر، ریاضی، داده","برنامه‌نویسی، ریاضی، ارزیابی، اخلاق","Python، کتابخانه‌های داده/ML","پایه ریاضی و برنامه‌نویسی، پروژه و مطالعه","شرکت فناوری، پژوهش، محصول","بسته به نقش؛ رقابت و تغییر سریع","داده/برنامه‌نویسی ← ML ← پژوهش/مهندسی","WEF; O*NET"],
-["مهندس عمران","مهندسی","طراحی و نظارت بر پروژه‌های زیرساخت و ساختمان.","عمران","ریاضی، طراحی، ایمنی، مدیریت پروژه","CAD، ابزارهای تحلیل و نقشه","تحصیل مرتبط، کارآموزی و مقررات حرفه‌ای","شرکت‌های مهندسی، ساخت‌وساز، نهادها","مستقل در برخی فعالیت‌ها با صلاحیت قانونی","کارآموز ← مهندس ← مدیر/متخصص","O*NET; BLS"],
-["مهندس برق","مهندسی","طراحی، آزمایش و نگهداری سامانه‌های برق و الکترونیک.","برق، الکترونیک","ریاضی، مدار، تحلیل، ایمنی","CAD، شبیه‌سازی، ابزار آزمایش","تحصیل و تجربه عملی","صنعت، انرژی، تولید، فناوری","پروژه مستقل با رعایت مقررات","کارآموز ← مهندس ← تخصص/مدیریت","O*NET; BLS"],
-["پزشک","سلامت","تشخیص، پیشگیری و درمان بیماری با آموزش و مجوز.","علوم پزشکی","علوم، ارتباط، تصمیم‌گیری، اخلاق","ابزارهای پزشکی و سامانه پرونده","مسیر رسمی پزشکی، آزمون‌ها، مجوزها","بیمارستان، درمانگاه، مراکز سلامت","فعالیت مستقل تنها با مجوزهای لازم","تحصیل ← آموزش تخصصی ← مجوز و فعالیت","BLS; منابع رسمی پزشکی"],
-["پرستار","سلامت","مراقبت، پایش و آموزش بیمار در تیم درمان.","پرستاری","ارتباط، مراقبت، دانش پزشکی، همکاری","سامانه پرونده، تجهیزات مراقبت","تحصیل، کارآموزی و شرایط مجوز","بیمارستان، درمانگاه، مراقبت","فعالیت مستقل تابع قوانین","تحصیل ← تجربه ← تخصص/سرپرستی","BLS; منابع رسمی"],
-["حسابدار","کسب‌وکار","ثبت، بررسی و گزارش اطلاعات مالی.","حسابداری، مالی","دقت، تحلیل، قوانین، محرمانگی","Excel، نرم‌افزارهای حسابداری","آموزش، تمرین، تجربه؛ گواهی بسته به نقش","شرکت‌ها، مؤسسات، سازمان‌ها","خدمات مستقل بسته به قوانین و تجربه","کارآموز ← حسابدار ← تحلیل/مدیریت","O*NET; BLS"],
-["معلم","آموزش","طراحی آموزش، تدریس و ارزیابی یادگیری.","رشته آموزشی مرتبط","ارتباط، برنامه‌ریزی، دانش موضوع","سامانه آموزش، ابزار محتوا","تحصیل/صلاحیت مطابق مقررات","مدرسه، آموزشگاه، آموزش آنلاین","آموزش خصوصی در چارچوب قوانین","معلم ← تخصص ← مدیریت/تولید محتوا","منابع رسمی آموزش; O*NET"],
-["بازاریاب دیجیتال","کسب‌وکار","برنامه‌ریزی و ارزیابی فعالیت‌های بازاریابی دیجیتال.","بازاریابی، مدیریت، مسیر مهارت‌محور","تحلیل، محتوا، ارتباط، خلاقیت","Analytics، SEO، ابزار تبلیغ","نمونه کمپین، دوره و تجربه","شرکت‌ها، آژانس‌ها، فروشگاه‌ها","امکان پروژه مستقل","کارآموز ← کارشناس ← مدیر","O*NET; WEF"],
-["کارشناس منابع انسانی","کسب‌وکار","کمک به جذب، آموزش، ارتباطات و فرایندهای کارکنان.","مدیریت، روان‌شناسی، منابع انسانی","ارتباط، نظم، محرمانگی، تحلیل","سامانه HR، ابزارهای اداری","تحصیل/مهارت، تجربه و شناخت قوانین","شرکت‌ها، سازمان‌ها","مشاوره مستقل با تخصص","کارشناس ← ارشد ← مدیر","O*NET; BLS"],
-["کارشناس کشاورزی","علوم و طبیعت","بهبود تولید، مدیریت منابع و بررسی محصولات.","کشاورزی، علوم گیاهی","مشاهده، علوم، داده، محیط‌زیست","ابزار آزمایش، سامانه‌های پایش","تحصیل و تجربه میدانی","مزارع، شرکت‌ها، پژوهش","فعالیت مستقل ممکن","کارشناس ← تخصص/مدیریت","O*NET"],
-["طراح رابط کاربری","فناوری و هنر","طراحی ظاهر و تعامل محصولات دیجیتال.","طراحی، گرافیک، مسیر مهارت‌محور","طراحی، پژوهش کاربر، نمونه‌سازی","Figma، ابزار نمونه‌سازی","تمرین، پروژه، نمونه‌کار","تیم محصول، شرکت، استودیو","فریلنس/دورکاری در برخی نقش‌ها","Junior ← UI ← تخصص/سرپرستی","O*NET; منابع طراحی"],
-["تحلیلگر داده","فناوری و کسب‌وکار","تبدیل داده به گزارش و بینش برای تصمیم‌گیری.","آمار، داده، کامپیوتر، اقتصاد","تحلیل، آمار، پرسش‌گری","Excel، SQL، Python، BI","تمرین داده، پروژه و نمونه‌کار","شرکت‌ها و سازمان‌ها","پروژه مستقل ممکن","تحلیلگر ← ارشد ← علم داده/مدیریت","O*NET; WEF"],
-["روان‌شناس","سلامت و اجتماع","ارزیابی و پژوهش رفتار و فرایندهای روانی؛ خدمات تخصصی تابع مقررات.","روان‌شناسی","گوش‌دادن، پژوهش، اخلاق","ابزارهای ارزیابی مجاز","تحصیل و الزامات حرفه‌ای/قانونی","مراکز، پژوهش، آموزش","فعالیت تخصصی تابع مقررات","تحصیل ← تخصص/پژوهش","BLS; منابع رسمی"],
-["معمار","مهندسی و هنر","طراحی فضا و هماهنگی پروژه‌های ساختمانی.","معماری","طراحی، تحلیل، ارتباط","CAD، BIM","تحصیل، نمونه‌کار، الزامات حرفه‌ای","دفاتر، پروژه، ساخت","مستقل در چارچوب صلاحیت","کارآموز ← معمار ← مدیریت","O*NET; BLS"],
-["مهندس مکانیک","مهندسی","طراحی، تحلیل و ساخت سامانه‌ها و تجهیزات مکانیکی.","مکانیک","ریاضی، طراحی، تحلیل","CAD، شبیه‌سازی","تحصیل، پروژه، تجربه","صنعت، تولید، انرژی","مشاوره پروژه‌ای بسته به صلاحیت","مهندس ← تخصص/مدیریت","O*NET; BLS"],
-["مدیر پروژه","مدیریت","هماهنگی هدف، زمان، منابع، ریسک و ارتباطات پروژه.","رشته‌های مختلف، مدیریت","برنامه‌ریزی، ارتباط، حل مسئله","ابزارهای پروژه، spreadsheet","تجربه پروژه، دانش روش‌ها","بسیاری از صنایع","مشاوره ممکن","هماهنگ‌کننده ← مدیر پروژه ← مدیر برنامه","O*NET; PMI"],
-["مترجم","هنر و زبان","انتقال معنای متن یا گفتار میان زبان‌ها.","زبان‌ها، ترجمه","زبان، تحقیق، دقت، فرهنگ","CAT tools، لغت‌نامه","تمرین، نمونه‌کار، تخصص موضوعی","نشر، شرکت‌ها، خدمات","پروژه مستقل رایج","ترجمه عمومی ← تخصص","O*NET"],
-["تولیدکننده محتوا","هنر و رسانه","تولید متن، تصویر یا ویدئو برای مخاطب و هدف مشخص.","رسانه، ارتباطات، مسیر مهارت‌محور","نوشتن، داستان، تحقیق، تدوین","ابزار ویرایش و انتشار","نمونه‌کار، تمرین و بازخورد","رسانه، برند، تیم‌ها","پروژه مستقل","تولید ← تخصص/مدیریت","O*NET; WEF"],
-["مدیر فروش","کسب‌وکار","هدایت فروش، ارتباط با مشتری و برنامه‌ریزی اهداف.","مدیریت، کسب‌وکار","ارتباط، تحلیل، مذاکره، سازماندهی","CRM، spreadsheet","تجربه مشتری و فروش","شرکت‌ها و تجارت","مشاوره/فروش مستقل در بعضی مدل‌ها","فروشنده ← سرپرست ← مدیر","O*NET"],
-["کارشناس آزمایشگاه","علوم و سلامت","انجام آزمون‌ها و ثبت نتایج علمی یا تشخیصی در چارچوب.","علوم آزمایشگاهی، شیمی، زیست","دقت، ایمنی، روش علمی","ابزار آزمایش، نرم‌افزار ثبت","تحصیل، آموزش ایمنی و صلاحیت","آزمایشگاه، صنعت، پژوهش","محدود به مجوزها","کارآموز ← کارشناس ← تخصص","O*NET; BLS"],
-["دامپزشک","علوم و سلامت","تشخیص و مراقبت سلامت حیوانات.","دامپزشکی","علوم، ارتباط، مشاهده","ابزار تشخیصی","تحصیل رسمی و مجوز","کلینیک، دامداری، پژوهش","با مجوز ممکن","تحصیل ← تخصص/فعالیت","BLS"],
-["مهندس صنایع","مهندسی و کسب‌وکار","بهبود فرایندها، بهره‌وری و کیفیت.","مهندسی صنایع","تحلیل، آمار، فرایند","Excel، شبیه‌سازی، ابزار کیفیت","تحصیل، پروژه","تولید، خدمات، مشاوره","مشاوره پروژه‌ای","تحلیل ← مهندس ← مدیریت","O*NET"],
-["متخصص شبکه","فناوری","راه‌اندازی، نگهداری و عیب‌یابی شبکه‌های رایانه‌ای.","کامپیوتر، IT","شبکه، عیب‌یابی، امنیت پایه","ابزارهای شبکه","آزمایشگاه، آموزش و تجربه","شرکت‌ها، سازمان‌ها","پشتیبانی مستقل گاهی","پشتیبانی ← شبکه ← تخصص","O*NET; BLS"],
-["توسعه‌دهنده بازی","فناوری و هنر","ساخت سیستم‌ها و تجربه‌های بازی دیجیتال.","کامپیوتر، هنر، مسیر مهارت‌محور","کدنویسی، طراحی، ریاضی، همکاری","Unity/Unreal و ابزارها","پروژه کوچک، نمونه‌کار، کار تیمی","استودیو، تیم مستقل","تیم مستقل ممکن","نمونه‌کار ← توسعه ← تخصص","O*NET"],
-["متخصص UX","فناوری و هنر","پژوهش و طراحی تجربه کاربر و بهبود تعامل.","طراحی، روان‌شناسی، کامپیوتر","پژوهش، همدلی، تحلیل","Figma، ابزار پژوهش","تمرین پژوهش، نمونه‌کار","تیم محصول، شرکت","دورکاری/مستقل گاهی","Junior ← UX ← پژوهش/مدیریت","O*NET"],
-["کارشناس محیط‌زیست","علوم و طبیعت","پایش و بررسی اثر فعالیت‌ها بر محیط‌زیست.","محیط‌زیست، زیست، علوم","تحلیل، علوم، گزارش‌نویسی","GIS، ابزار پایش","تحصیل و تجربه میدانی","پژوهش، سازمان، صنعت","مشاوره تابع مقررات","کارشناس ← تخصص","O*NET"],
-["کارشناس لجستیک","کسب‌وکار","هماهنگی جریان کالا، موجودی و حمل‌ونقل.","مدیریت، صنایع، زنجیره تأمین","برنامه‌ریزی، تحلیل، ارتباط","ERP، spreadsheet","تجربه، آموزش، آشنایی فرایند","تجارت، تولید، حمل","مشاوره محدود","هماهنگی ← تخصص/مدیریت","O*NET"],
-["فیلم‌بردار/تدوینگر","هنر و رسانه","ثبت، تدوین و آماده‌سازی محتوای تصویری.","رسانه، هنر، مسیر مهارت‌محور","داستان، دید بصری، نظم","دوربین، نرم‌افزار تدوین","تمرین و نمونه‌کار","رسانه، تبلیغات، تولید","پروژه مستقل","دستیار ← تدوینگر/فیلم‌بردار ← تخصص","O*NET"]
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo" onclick="showSection('home')">
+        <img src="masir-logo.webp" alt="لوگوی مسیر" class="logo-img">
+        <div class="logo-text">
+          <strong>مسیر</strong>
+          <span>راهنمای آینده شغلی</span>
+        </div>
+      </div>
+      <nav class="nav" id="mainNav">
+        <button onclick="showSection('home')">خانه</button>
+        <button onclick="showSection('jobs')">مشاغل</button>
+        <button onclick="showSection('fields')">رشته‌ها</button>
+        <button onclick="showSection('quiz')">آزمون علاقه‌سنجی</button>
+        <button onclick="showSection('compare')">مقایسه</button>
+        <button onclick="showSection('about')">درباره</button>
+      </nav>
+      <button class="menu-toggle" onclick="toggleMobileMenu()" aria-label="منو">☰</button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <button onclick="showSection('home'); toggleMobileMenu()">خانه</button>
+    <button onclick="showSection('jobs'); toggleMobileMenu()">مشاغل</button>
+    <button onclick="showSection('fields'); toggleMobileMenu()">رشته‌ها</button>
+    <button onclick="showSection('quiz'); toggleMobileMenu()">آزمون علاقه‌سنجی</button>
+    <button onclick="showSection('compare'); toggleMobileMenu()">مقایسه</button>
+    <button onclick="showSection('about'); toggleMobileMenu()">درباره</button>
+  </div>
+
+  <main>
+    <section id="home" class="section active">
+      <div class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+          <div class="hero-badge">پروژه کارگاه کامپیوتر دهم</div>
+          <h1>مسیرت رو <span>هوشمندانه</span> پیدا کن</h1>
+          <p class="hero-desc">سامانه راهنمای دیجیتال برای شناخت رشته‌های تحصیلی، مشاغل و مسیرهای شغلی آینده. با آزمون علاقه‌سنجی شروع کن و نقشه ورود به هر شغل را ببین.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" onclick="showSection('quiz')">شروع آزمون علاقه‌سنجی</button>
+            <button class="btn btn-glass btn-lg" onclick="showSection('jobs')">مشاهده مشاغل</button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong>+۳۰</strong><span>شغل</span></div>
+            <div class="stat"><strong>+۱۵</strong><span>رشته</span></div>
+            <div class="stat"><strong>نقشه ورود</strong><span>قدم‌به‌قدم</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="features">
+          <div class="feature-card" onclick="showSection('jobs')">
+            <div class="feature-icon">💼</div>
+            <h3>بانک مشاغل</h3>
+            <p>مشاغل با جزئیات کامل، مهارت‌ها، ابزارها و نقشه ورود به شغل</p>
+          </div>
+          <div class="feature-card" onclick="showSection('fields')">
+            <div class="feature-icon">🎓</div>
+            <h3>رشته‌های تحصیلی</h3>
+            <p>معرفی رشته‌ها، دروس اصلی، مشاغل مرتبط و فرصت‌های ادامه تحصیل</p>
+          </div>
+          <div class="feature-card" onclick="showSection('quiz')">
+            <div class="feature-icon">🧭</div>
+            <h3>آزمون علاقه‌سنجی</h3>
+            <p>شناخت بهتر علایق و دریافت پیشنهاد حوزه‌های شغلی متناسب</p>
+          </div>
+          <div class="feature-card" onclick="showSection('compare')">
+            <div class="feature-icon">⚖️</div>
+            <h3>مقایسه هوشمند</h3>
+            <p>مقایسه دو یا چند شغل و رشته از نظر مهارت، مسیر و بازار کار</p>
+          </div>
+        </div>
+
+        <div class="search-section">
+          <h2 class="search-title">جست‌وجوی سریع</h2>
+          <div class="search-box">
+            <input type="text" id="globalSearch" placeholder="نام شغل یا رشته را بنویس..." onkeyup="handleGlobalSearch(event)">
+            <button onclick="handleGlobalSearch()">جست‌وجو</button>
+          </div>
+          <div id="searchResults" class="search-results"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="jobs" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>بانک اطلاعات مشاغل</h2>
+          <p class="section-desc">روی هر کارت کلیک کن تا جزئیات کامل و <strong>نقشه ورود به شغل</strong> را ببینی.</p>
+        </div>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">همه</button>
+          <button class="filter-btn" data-filter="فناوری">فناوری و دیجیتال</button>
+          <button class="filter-btn" data-filter="مهندسی">مهندسی</button>
+          <button class="filter-btn" data-filter="سلامت">سلامت</button>
+          <button class="filter-btn" data-filter="آموزش">آموزش</button>
+          <button class="filter-btn" data-filter="کسب‌وکار">کسب‌وکار و مالی</button>
+        </div>
+        <div class="cards-grid" id="jobsGrid"></div>
+      </div>
+    </section>
+
+    <section id="job-detail" class="section">
+      <div class="container">
+        <button class="btn-back" onclick="showSection('jobs')">← بازگشت به لیست مشاغل</button>
+        <div id="jobDetailContent"></div>
+      </div>
+    </section>
+
+    <section id="fields" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>رشته‌های تحصیلی</h2>
+          <p class="section-desc">معرفی رشته‌ها همراه با دروس اصلی، مهارت‌ها و مشاغل مرتبط.</p>
+        </div>
+        <div class="cards-grid" id="fieldsGrid"></div>
+      </div>
+    </section>
+
+    <section id="field-detail" class="section">
+      <div class="container">
+        <button class="btn-back" onclick="showSection('fields')">← بازگشت به لیست رشته‌ها</button>
+        <div id="fieldDetailContent"></div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>آزمون علاقه‌سنجی اولیه</h2>
+          <p class="section-desc">این آزمون فقط برای خودشناسی است و نتیجه آن تعیین‌کننده قطعی رشته یا شغل نیست.</p>
+        </div>
+        <div id="quizStart">
+          <div class="quiz-intro">
+            <div class="quiz-icon">🧭</div>
+            <h3>۱۲ سؤال ساده</h3>
+            <p>به سؤالات با صداقت پاسخ بده. در پایان چند حوزه شغلی متناسب با علایقت پیشنهاد می‌شود.</p>
+            <button class="btn btn-primary btn-lg" onclick="startQuiz()">شروع آزمون</button>
+          </div>
+        </div>
+        <div id="quizQuestions" style="display:none;">
+          <div class="quiz-progress">
+            <div class="progress-bar"><div id="progressFill"></div></div>
+            <span id="progressText">سؤال ۱ از ۱۲</span>
+          </div>
+          <div id="questionBox" class="question-box"></div>
+          <div class="quiz-nav">
+            <button class="btn btn-outline-dark" id="prevBtn" onclick="prevQuestion()" disabled>قبلی</button>
+            <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()">بعدی</button>
+          </div>
+        </div>
+        <div id="quizResult" style="display:none;"></div>
+      </div>
+    </section>
+
+    <section id="compare" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>مقایسه مشاغل و رشته‌ها</h2>
+          <p class="section-desc">دو شغل یا دو رشته را انتخاب کن تا تفاوت‌ها را ببینی.</p>
+        </div>
+        <div class="compare-controls">
+          <div class="compare-select">
+            <label>مورد اول</label>
+            <select id="compare1"></select>
+          </div>
+          <div class="compare-select">
+            <label>مورد دوم</label>
+            <select id="compare2"></select>
+          </div>
+          <button class="btn btn-primary" onclick="runCompare()">مقایسه کن</button>
+        </div>
+        <div id="compareResult"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>درباره سامانه مسیر</h2>
+        </div>
+        <div class="about-content">
+          <div class="about-logo">
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gIoSUNDX1BST0ZJTEUAAQEAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANv/bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIBAAEAAMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAAAQIEBQYHCAP/xABTEAEAAQMCAgYGBgYFCAYLAQAAAQIDBAURBjEHEiFBUWETInGBkaEUQlKxwdEVIzJDYnIXU4KS0jNUk5SissLhJCVzg/DxFjU2REVVY2R0hLOj/8QAGgEBAAMBAQEAAAAAAAAAAAAAAAEEBQMCBv/EADMRAQACAQIEBAQFBAMBAQAAAAABAgMEEQUSITETMkFRFCJhkUJScYGhM7HR8BUjwWLh/9oADAMBAAIRAxEAPwDv4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAASAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEQkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAO8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARKUbJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQACQAAAAAAAAAAAAAAAAAAAAAB//Z" alt="لوگوی مسیر" width="120">
+          </div>
+          <p><strong>مسیر</strong> یک راهنمای دیجیتال برای کمک به دانش‌آموزان در شناخت رشته‌های تحصیلی، مشاغل و مسیرهای شغلی آینده است.</p>
+          <h3>هدف پروژه</h3>
+          <p>ایجاد یک مرجع کاربردی که دانش‌آموزان بتوانند با اطلاعات دقیق‌تر و بدون عددسازی، تصمیم آگاهانه‌تری برای آینده خود بگیرند.</p>
+          <h3>قابلیت‌های اصلی</h3>
+          <ul>
+            <li>بانک اطلاعات مشاغل با <strong>نقشه کامل ورود به شغل</strong></li>
+            <li>معرفی رشته‌های تحصیلی و مشاغل مرتبط</li>
+            <li>آزمون علاقه‌سنجی اولیه (غیرقطعی)</li>
+            <li>امکان مقایسه مشاغل و رشته‌ها</li>
+            <li>جست‌وجوی سریع</li>
+          </ul>
+          <h3>توجه مهم</h3>
+          <p>اطلاعات مربوط به بازار کار بر اساس منابع عمومی جمع‌آوری شده‌اند. درآمدها و آمار دقیق بدون منبع معتبر ارائه نشده‌اند. همیشه منابع اصلی را بررسی کنید.</p>
+          <h3>تیم پروژه</h3>
+          <ul>
+            <li>مدیر پروژه و مستندساز</li>
+            <li>پژوهشگر اول: صدرا</li>
+            <li>پژوهشگر دوم: میری</li>
+          </ul>
+          <h3>منابع پیشنهادی</h3>
+          <ul>
+            <li>سایت‌های کاریابی معتبر ایرانی</li>
+            <li>سامانه وزارت تعاون، کار و رفاه اجتماعی</li>
+            <li>دفترچه‌های سازمان سنجش و سایت‌های دانشگاهی</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gIoSUNDX1BST0ZJTEUAAQEAAAIYAAAAAAQwAABtbnRyUkdCIFhZWiAAAAAAAAAAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAAHRyWFlaAAABZAAAABRnWFlaAAABeAAAABRiWFlaAAABjAAAABRyVFJDAAABoAAAAChnVFJDAAABoAAAAChiVFJDAAABoAAAACh3dHB0AAAByAAAABRjcHJ0AAAB3AAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAFgAAAAcAHMAUgBHAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhZWiAAAAAAAABvogAAOPUAAAOQWFlaIAAAAAAAAGKZAAC3hQAAGNpYWVogAAAAAAAAJKAAAA+EAAC2z3BhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABYWVogAAAAAAAA9tYAAQAAAADTLW1sdWMAAAAAAAAAAQAAAAxlblVTAAAAIAAAABwARwBvAG8AZwBsAGUAIABJAG4AYwAuACAAMgAwADEANv/bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIBAAEAAMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAAAQIEBQYHCAP/xABTEAEAAQMCAgYGBgYFCAYLAQAAAQIDBAURBjEHEiFBUWETInGBkaEUQlKxwdEVIzJDYnIXU4KS0jNUk5SissLhJCVzg/DxFjU2REVVY2R0hLOj/8QAGgEBAAMBAQEAAAAAAAAAAAAAAAEEBQMCBv/EADMRAQACAQIEBAQFBAMBAQAAAAABAgMEEQUSITETMkFRFCJhkUJScYGhM7HR8BUjwWLh/9oADAMBAAIRAxEAPwDv4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAASAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEQkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAO8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARKUbJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQACQAAAAAAAAAAAAAAAAAAAAAB//Z" alt="مسیر" width="36">
+        <span>مسیر</span>
+      </div>
+      <p>سامانه راهنمای دیجیتال مشاغل و انتخاب رشته — پروژه کارگاه کامپیوتر دهم</p>
+      <p class="footer-note">این سامانه یک نمونه اولیه آموزشی است و جایگزین مشاوره تخصصی نیست.</p>
+    </div>
+  </footer>
+
+  <script>
+// بانک اطلاعات مشاغل و رشته‌ها - سامانه مسیر
+// توجه: اطلاعات جهت نمونه اولیه آموزشی است. منابع را در گزارش نهایی مستند کنید.
+
+const jobs = [
+  {
+    id: "programmer",
+    title: "برنامه‌نویس نرم‌افزار",
+    category: "فناوری",
+    short: "طراحی، توسعه و نگهداری نرم‌افزارها و اپلیکیشن‌ها",
+    description: "برنامه‌نویس نرم‌افزار کد می‌نویسد، باگ‌ها را رفع می‌کند و سیستم‌های نرم‌افزاری را توسعه می‌دهد. می‌تواند در حوزه وب، موبایل یا دسکتاپ تخصص پیدا کند.",
+    relatedFields: ["مهندسی کامپیوتر", "علوم کامپیوتر", "فناوری اطلاعات"],
+    skills: ["منطق برنامه‌نویسی", "حل مسئله", "کار تیمی", "یادگیری مستمر", "نسخه‌کنترلی (Git)"],
+    tools: ["VS Code / PyCharm", "Git & GitHub", "زبان‌هایی مثل Python، JavaScript، Java یا C#", "دیتابیس (SQL/NoSQL)"],
+    entry: "دیپلم کافی است اما دانش دانشگاهی یا دوره‌های معتبر کمک بزرگی می‌کند. نمونه‌کار (Portfolio) بسیار مهم است.",
+    market: "تقاضای بالا در ایران و جهان. امکان دورکاری و فریلنسری زیاد است. مهارت‌های عملی مهم‌تر از مدرک صرف هستند.",
+    remote: "بله، بسیار رایج",
+    independent: "بله (فریلنسری و استارتاپ)",
+    path: "جونیور ← میانی ← سنیور ← لید فنی / معمار نرم‌افزار",
+    roadmap: [
+      { title: "آشنایی با مفاهیم پایه", desc: "منطق، الگوریتم، ساختار داده و یک زبان برنامه‌نویسی (پیشنهاد: Python یا JavaScript)" },
+      { title: "ساخت پروژه‌های کوچک", desc: "چند پروژه عملی بسازید و در GitHub قرار دهید" },
+      { title: "یادگیری ابزارهای حرفه‌ای", desc: "Git، دیتابیس، فریم‌ورک‌ها و اصول کار تیمی" },
+      { title: "نمونه‌کار و رزومه", desc: "پورتفولیو قوی بسازید و برای موقعیت جونیور اقدام کنید" },
+      { title: "پیشرفت مداوم", desc: "یادگیری فناوری‌های جدید و کسب تجربه در پروژه‌های واقعی" }
+    ],
+    challenges: ["رقابت بالا", "نیاز به یادگیری همیشگی", "نشست طولانی پشت سیستم"],
+    sources: "منابع عمومی بازار کار فناوری، سایت‌های کاریابی ایرانی و مستندات رسمی زبان‌های برنامه‌نویسی"
+  },
+  {
+    id: "ai-specialist",
+    title: "متخصص هوش مصنوعی / یادگیری ماشین",
+    category: "فناوری",
+    short: "طراحی و پیاده‌سازی مدل‌های هوشمند و سیستم‌های مبتنی بر داده",
+    description: "متخصص هوش مصنوعی با داده‌ها کار می‌کند، مدل‌های یادگیری ماشین می‌سازد و راه‌حل‌های هوشمند برای مسائل واقعی طراحی می‌کند.",
+    relatedFields: ["مهندسی کامپیوتر", "علوم داده", "ریاضی و آمار", "هوش مصنوعی"],
+    skills: ["ریاضیات و آمار", "برنامه‌نویسی (Python)", "یادگیری ماشین", "پردازش داده", "تفکر تحلیلی"],
+    tools: ["Python", "TensorFlow / PyTorch", "Scikit-learn", "Jupyter", "Pandas & NumPy"],
+    entry: "پایه قوی در ریاضی و برنامه‌نویسی ضروری است. مدرک مرتبط یا دوره‌های تخصصی معتبر توصیه می‌شود.",
+    market: "یکی از حوزه‌های در حال رشد سریع. تقاضای بالا در شرکت‌های بزرگ و استارتاپ‌ها.",
+    remote: "بله",
+    independent: "تا حدی (مشاوره و پروژه‌های تخصصی)",
+    path: "کارآموز / جونیور ← مهندس ML ← متخصص ارشد ← پژوهشگر یا مدیر فنی AI",
+    roadmap: [
+      { title: "تقویت ریاضی و آمار", desc: "جبر خطی، احتمال و آمار کاربردی" },
+      { title: "تسلط بر Python و کتابخانه‌های داده", desc: "Pandas، NumPy و مصورسازی داده" },
+      { title: "یادگیری ماشین کلاسیک", desc: "الگوریتم‌های نظارت‌شده و بدون نظارت" },
+      { title: "یادگیری عمیق و پروژه‌های واقعی", desc: "شبکه‌های عصبی و کار روی دیتاست‌های واقعی" },
+      { title: "ساخت پورتفولیو تخصصی", desc: "پروژه‌های قابل ارائه و مشارکت در مسابقات یا مقالات" }
+    ],
+    challenges: ["نیاز به دانش ریاضی قوی", "رقابت بین‌المللی", "منابع محاسباتی"],
+    sources: "مستندات رسمی TensorFlow/PyTorch، دوره‌های معتبر بین‌المللی و گزارش‌های بازار کار فناوری"
+  },
+  {
+    id: "uiux",
+    title: "طراح رابط و تجربه کاربری (UI/UX)",
+    category: "فناوری",
+    short: "طراحی ظاهر و تجربه استفاده از محصولات دیجیتال",
+    description: "طراح UI/UX رابط کاربری زیبا و تجربه کاربری روان برای وب‌سایت‌ها و اپلیکیشن‌ها ایجاد می‌کند تا کاربر راحت‌تر به هدفش برسد.",
+    relatedFields: ["طراحی صنعتی", "گرافیک", "تعامل انسان و کامپیوتر", "مهندسی نرم‌افزار"],
+    skills: ["همدلی با کاربر", "تفکر طراحی", "مصورسازی", "آزمون قابلیت استفاده", "کار تیمی با توسعه‌دهندگان"],
+    tools: ["Figma", "Adobe XD", "Sketch", "Miro", "ابزارهای پروتوتایپ"],
+    entry: "نمونه کار قوی مهم‌تر از مدرک است. دوره‌های تخصصی و تمرین عملی مسیر اصلی ورود هستند.",
+    market: "تقاضای خوب در شرکت‌های نرم‌افزاری و استارتاپ‌ها. امکان دورکاری بالاست.",
+    remote: "بله، بسیار رایج",
+    independent: "بله (فریلنسری)",
+    path: "جونیور UI/UX ← میانی ← سنیور ← لید طراحی محصول",
+    roadmap: [
+      { title: "اصول طراحی و روان‌شناسی کاربر", desc: "یادگیری مبانی UI و UX" },
+      { title: "تسلط بر Figma", desc: "طراحی رابط و ساخت پروتوتایپ تعاملی" },
+      { title: "ساخت چند پروژه کامل", desc: "از تحقیق کاربر تا طراحی نهایی" },
+      { title: "آزمون و بهبود", desc: "تست قابلیت استفاده و دریافت بازخورد" },
+      { title: "ساخت پورتفولیو حرفه‌ای", desc: "ارائه پروژه‌ها به صورت داستان‌محور" }
+    ],
+    challenges: ["تغییر سلیقه‌ها", "نیاز به ارتباط قوی با تیم فنی", "رقابت در کیفیت نمونه‌کار"],
+    sources: "مستندات Figma، منابع Nielsen Norman Group و تجربیات طراحان ایرانی"
+  },
+  {
+    id: "cybersecurity",
+    title: "متخصص امنیت سایبری",
+    category: "فناوری",
+    short: "حفاظت از سیستم‌ها، شبکه‌ها و داده‌ها در برابر تهدیدات",
+    description: "متخصص امنیت سایبری آسیب‌پذیری‌ها را شناسایی می‌کند، سیستم‌ها را امن می‌سازد و در برابر حملات از اطلاعات محافظت می‌کند.",
+    relatedFields: ["مهندسی کامپیوتر", "فناوری اطلاعات", "امنیت اطلاعات"],
+    skills: ["شبکه", "سیستم‌عامل", "تفکر نفوذی (اخلاقی)", "مدیریت ریسک", "تحلیل لاگ"],
+    tools: ["Wireshark", "Metasploit", "Nmap", "ابزارهای SIEM", "سیستم‌عامل‌های امنیتی"],
+    entry: "دانش شبکه و سیستم‌عامل پایه ضروری است. گواهینامه‌های معتبر (مثل CompTIA Security+ یا معادل) کمک‌کننده هستند.",
+    market: "تقاضای رو به رشد به دلیل افزایش تهدیدات. موقعیت‌های سازمانی و مشاوره.",
+    remote: "تا حدی",
+    independent: "بله (مشاوره امنیتی)",
+    path: "کارشناس امنیت ← تحلیل‌گر تهدید ← متخصص ارشد ← مدیر امنیت اطلاعات (CISO)",
+    roadmap: [
+      { title: "مبانی شبکه و سیستم‌عامل", desc: "TCP/IP، لینوکس و ویندوز" },
+      { title: "مفاهیم امنیت", desc: "رمزنگاری، احراز هویت و انواع حملات" },
+      { title: "تمرین عملی و آزمایشگاه", desc: "محیط‌های تمرین نفوذ اخلاقی" },
+      { title: "گواهینامه و تجربه", desc: "کسب گواهی معتبر و کارآموزی" },
+      { title: "تخصص‌گرایی", desc: "انتخاب حوزه (امنیت شبکه، اپلیکیشن، کلود و غیره)" }
+    ],
+    challenges: ["مسئولیت بالا", "نیاز به به‌روز بودن مداوم", "فشار در زمان حادثه"],
+    sources: "منابع OWASP، مستندات گواهینامه‌های بین‌المللی و گزارش‌های امنیتی"
+  },
+  {
+    id: "graphic-designer",
+    title: "طراح گرافیک",
+    category: "فناوری",
+    short: "خلق آثار بصری برای برند، تبلیغات و رسانه‌ها",
+    description: "طراح گرافیک پیام‌ها را به صورت تصویری منتقل می‌کند؛ از لوگو و هویت بصری تا پست شبکه‌های اجتماعی و بسته‌بندی.",
+    relatedFields: ["ارتباط تصویری", "گرافیک", "هنرهای تجسمی"],
+    skills: ["خلاقیت", "تسلط بر اصول طراحی", "ارتباط با مشتری", "مدیریت زمان", "نرم‌افزارهای گرافیکی"],
+    tools: ["Adobe Photoshop", "Illustrator", "InDesign", "Figma", "Canva (سطح مبتدی)"],
+    entry: "نمونه کار قوی مهم‌ترین شرط ورود است. مدرک مرتبط یا دوره تخصصی کمک می‌کند.",
+    market: "بازار رقابتی. امکان کار در آژانس، شرکت یا به صورت فریلنس.",
+    remote: "بله",
+    independent: "بله، بسیار رایج",
+    path: "طراح جونیور ← طراح میانی ← آرت‌دایرکتور ← مدیر خلاقیت",
+    roadmap: [
+      { title: "اصول طراحی و تئوری رنگ", desc: "ترکیب‌بندی، تایپوگرافی و رنگ" },
+      { title: "تسلط بر نرم‌افزارها", desc: "Photoshop و Illustrator در اولویت" },
+      { title: "ساخت پروژه‌های واقعی", desc: "لوگو، پوستر، هویت بصری" },
+      { title: "پورتفولیو حرفه‌ای", desc: "ارائه بهترین کارها به صورت منسجم" },
+      { title: "ارتباط با بازار", desc: "فریلنسری، آژانس یا استخدام" }
+    ],
+    challenges: ["سلیقه مشتری", "مهلت‌های فشرده", "رقابت قیمتی"],
+    sources: "منابع آموزشی Adobe و تجربیات طراحان حرفه‌ای ایرانی"
+  },
+  {
+    id: "digital-marketing",
+    title: "متخصص بازاریابی دیجیتال",
+    category: "کسب‌وکار",
+    short: "تبلیغ و رشد برند از طریق کانال‌های آنلاین",
+    description: "متخصص بازاریابی دیجیتال با استفاده از شبکه‌های اجتماعی، تبلیغات آنلاین، محتوا و تحلیل داده، مخاطب را جذب و تبدیل می‌کند.",
+    relatedFields: ["مدیریت بازرگانی", "بازاریابی", "ارتباطات", "مدیریت رسانه"],
+    skills: ["تولید محتوا", "تحلیل داده", "تبلیغات دیجیتال", "سئو", "ارتباطات"],
+    tools: ["Google Analytics", "Meta Business Suite", "Google Ads", "ابزارهای سئو", "Canva / ابزارهای طراحی"],
+    entry: "دانش پایه بازاریابی + مهارت عملی در کمپین‌ها. گواهینامه‌های گوگل و متا مفید هستند.",
+    market: "تقاضای بالا در کسب‌وکارهای آنلاین و سنتی که به فضای دیجیتال مهاجرت کرده‌اند.",
+    remote: "بله",
+    independent: "بله (مشاوره و فریلنس)",
+    path: "کارشناس جونیور ← متخصص ← مدیر دیجیتال مارکتینگ ← مدیر بازاریابی",
+    roadmap: [
+      { title: "مبانی بازاریابی و رفتار مصرف‌کننده", desc: "درک اصول بازاریابی" },
+      { title: "یادگیری کانال‌های اصلی", desc: "شبکه‌های اجتماعی، تبلیغات و محتوا" },
+      { title: "ابزارهای تحلیلی", desc: "گوگل آنالیتیکس و اندازه‌گیری نتایج" },
+      { title: "اجرای کمپین واقعی", desc: "مدیریت بودجه و بهینه‌سازی" },
+      { title: "ساخت رزومه عملی", desc: "نتایج قابل اندازه‌گیری از کمپین‌ها" }
+    ],
+    challenges: ["تغییر الگوریتم‌ها", "رقابت تبلیغاتی", "نیاز به خلاقیت مداوم"],
+    sources: "دوره‌های رسمی Google و Meta، منابع بازاریابی دیجیتال فارسی و انگلیسی"
+  },
+  {
+    id: "data-analyst",
+    title: "کارشناس تحلیل داده",
+    category: "فناوری",
+    short: "استخراج بینش از داده‌ها برای تصمیم‌گیری بهتر",
+    description: "تحلیل‌گر داده داده‌های خام را پاکسازی، تحلیل و مصورسازی می‌کند تا به سازمان‌ها در تصمیم‌گیری کمک کند.",
+    relatedFields: ["آمار", "علوم کامپیوتر", "اقتصاد", "مهندسی صنایع"],
+    skills: ["آمار", "SQL", "مصورسازی", "تفکر انتقادی", "ارائه نتایج"],
+    tools: ["Excel / Google Sheets", "SQL", "Python یا R", "Power BI / Tableau", "Jupyter"],
+    entry: "پایه آماری و مهارت کار با داده ضروری است. پروژه‌های عملی و نمونه‌کار مهم‌اند.",
+    market: "تقاضای رو به رشد در سازمان‌های داده‌محور.",
+    remote: "بله",
+    independent: "تا حدی",
+    path: "تحلیل‌گر جونیور ← تحلیل‌گر میانی ← دانشمند داده یا مدیر تحلیل",
+    roadmap: [
+      { title: "تسلط بر اکسل و آمار پایه", desc: "تحلیل توصیفی و نمودارها" },
+      { title: "یادگیری SQL", desc: "استخراج داده از پایگاه‌های داده" },
+      { title: "Python یا R برای تحلیل", desc: "پاکسازی و تحلیل پیشرفته‌تر" },
+      { title: "مصورسازی و داشبورد", desc: "Power BI یا Tableau" },
+      { title: "پروژه‌های واقعی", desc: "تحلیل دیتاست‌های عمومی و ارائه بینش" }
+    ],
+    challenges: ["کیفیت داده", "ارتباط با ذی‌نفعان غیرفنی", "نیاز به دقت بالا"],
+    sources: "منابع آموزشی SQL و Python، مستندات Power BI و تجربیات تحلیل‌گران"
+  },
+  {
+    id: "accountant",
+    title: "حسابدار",
+    category: "کسب‌وکار",
+    short: "ثبت، بررسی و گزارش‌گیری امور مالی سازمان‌ها",
+    description: "حسابدار تراکنش‌های مالی را ثبت می‌کند، صورت‌های مالی تهیه می‌کند و به رعایت قوانین مالیاتی و استانداردهای حسابداری کمک می‌کند.",
+    relatedFields: ["حسابداری", "مدیریت مالی", "اقتصاد"],
+    skills: ["دقت", "آشنایی با قوانین مالیاتی", "نرم‌افزارهای حسابداری", "تحلیل مالی", "محرمانگی"],
+    tools: ["نرم‌افزارهای حسابداری ایرانی (سپیدار، هلو و مشابه)", "Excel", "سامانه‌های مالیاتی"],
+    entry: "مدرک مرتبط معمولاً مورد نیاز است. آشنایی با قوانین مالیاتی ایران ضروری است.",
+    market: "تقاضای پایدار در شرکت‌ها، مؤسسات و به صورت مستقل.",
+    remote: "محدود",
+    independent: "بله (دفتر حسابداری)",
+    path: "حسابدار ← حسابدار ارشد ← مدیر مالی ← مشاور مالی",
+    roadmap: [
+      { title: "یادگیری اصول حسابداری", desc: "دفاتر، صورت‌های مالی و استانداردها" },
+      { title: "نرم‌افزارهای حسابداری", desc: "تسلط بر نرم‌افزارهای رایج در ایران" },
+      { title: "قوانین مالیاتی", desc: "آشنایی با تکالیف مالیاتی و اظهارنامه" },
+      { title: "تجربه عملی", desc: "کارآموزی یا کار در شرکت" },
+      { title: "تخصص‌گرایی", desc: "حسابرسی، مالیات یا مدیریت مالی" }
+    ],
+    challenges: ["تغییر قوانین", "دقت بسیار بالا", "فشار در زمان اظهارنامه"],
+    sources: "سازمان امور مالیاتی، استانداردهای حسابداری ایران و نرم‌افزارهای معتبر"
+  },
+  {
+    id: "teacher",
+    title: "معلم / دبیر",
+    category: "آموزش",
+    short: "آموزش و تربیت دانش‌آموزان در مدارس",
+    description: "معلم دانش و مهارت را به دانش‌آموزان منتقل می‌کند و در رشد شخصیتی و تحصیلی آن‌ها نقش دارد.",
+    relatedFields: ["علوم تربیتی", "رشته‌های دبیری", "مشاوره"],
+    skills: ["صبر", "ارتباط مؤثر", "مدیریت کلاس", "تسلط بر موضوع درسی", "خلاقیت در تدریس"],
+    tools: ["تخته و ابزار کمک‌آموزشی", "پلتفرم‌های آموزشی آنلاین", "نرم‌افزارهای تولید محتوا"],
+    entry: "معمولاً نیاز به مدرک مرتبط و قبولی در فرآیند جذب آموزش و پرورش یا مدارس غیرانتفاعی دارد.",
+    market: "نیاز همیشگی به معلم باکیفیت. امکان تدریس خصوصی نیز وجود دارد.",
+    remote: "محدود (بیشتر حضوری)",
+    independent: "بله (تدریس خصوصی)",
+    path: "معلم ← معلم با تجربه ← معاون / مدیر مدرسه ← کارشناس آموزشی",
+    roadmap: [
+      { title: "تسلط بر موضوع درسی", desc: "دانش عمیق در رشته مورد تدریس" },
+      { title: "مهارت‌های تربیتی", desc: "روان‌شناسی تربیتی و روش تدریس" },
+      { title: "تجربه عملی", desc: "کارآموزی یا تدریس آزمایشی" },
+      { title: "ورود به سیستم آموزشی", desc: "آزمون‌ها و فرآیندهای جذب" },
+      { title: "توسعه حرفه‌ای", desc: "دوره‌های ضمن خدمت و نوآوری در تدریس" }
+    ],
+    challenges: ["فشار کاری", "تفاوت سطح دانش‌آموزان", "نیاز به انرژی بالا"],
+    sources: "وزارت آموزش و پرورش، مراکز تربیت معلم و تجربیات معلمان"
+  },
+  {
+    id: "nurse",
+    title: "پرستار",
+    category: "سلامت",
+    short: "مراقبت از بیماران و حمایت از تیم درمانی",
+    description: "پرستار مراقبت‌های مستقیم از بیماران را انجام می‌دهد، علائم را پایش می‌کند و با پزشکان و خانواده بیمار همکاری می‌کند.",
+    relatedFields: ["پرستاری", "علوم پزشکی"],
+    skills: ["همدلی", "دقت", "کار تحت فشار", "ارتباطات", "دانش بالینی"],
+    tools: ["تجهیزات پزشکی", "سامانه‌های پرونده الکترونیک", "پروتکل‌های مراقبتی"],
+    entry: "مدرک کارشناسی پرستاری و قبولی در فرآیندهای مرتبط با وزارت بهداشت ضروری است.",
+    market: "نیاز بالا به پرستار در بیمارستان‌ها و مراکز درمانی.",
+    remote: "خیر (عمدتاً حضوری)",
+    independent: "محدود",
+    path: "پرستار ← پرستار ارشد ← سوپروایزر ← مدیریت پرستاری",
+    roadmap: [
+      { title: "ورود به رشته پرستاری", desc: "قبولی در کنکور و تحصیل در دانشکده پرستاری" },
+      { title: "آموزش بالینی", desc: "کارآموزی در بیمارستان‌ها" },
+      { title: "فارغ‌التحصیلی و مجوز", desc: "اخذ مدارک لازم برای اشتغال" },
+      { title: "شروع کار", desc: "استخدام در مراکز درمانی" },
+      { title: "تخصص و ارتقا", desc: "دوره‌های تخصصی و مسئولیت‌های بالاتر" }
+    ],
+    challenges: ["شیفت‌های سخت", "فشار روحی", "مسئولیت جان افراد"],
+    sources: "وزارت بهداشت، درمان و آموزش پزشکی و انجمن‌های پرستاری"
+  },
+  {
+    id: "civil-engineer",
+    title: "مهندس عمران",
+    category: "مهندسی",
+    short: "طراحی، نظارت و اجرای پروژه‌های ساختمانی و زیربنایی",
+    description: "مهندس عمران در طراحی و ساخت ساختمان‌ها، راه‌ها، پل‌ها و سازه‌های زیربنایی نقش دارد و ایمنی و استحکام را تضمین می‌کند.",
+    relatedFields: ["مهندسی عمران", "مهندسی معماری"],
+    skills: ["محاسبات سازه", "نقشه‌خوانی", "مدیریت پروژه", "نرم‌افزارهای مهندسی", "کار تیمی"],
+    tools: ["AutoCAD", "ETABS / SAFE", "نرم‌افزارهای مدیریت پروژه", "ابزارهای نقشه‌برداری"],
+    entry: "مدرک کارشناسی مهندسی عمران معمولاً ضروری است. پروانه اشتغال از نظام مهندسی برای فعالیت‌های رسمی لازم است.",
+    market: "وابسته به وضعیت ساخت‌وساز و پروژه‌های عمرانی.",
+    remote: "محدود",
+    independent: "بله (دفتر مهندسی)",
+    path: "مهندس جونیور ← مهندس ناظر / طراح ← مدیر پروژه ← پایه بالاتر نظام مهندسی",
+    roadmap: [
+      { title: "تحصیل در مهندسی عمران", desc: "دروس پایه و تخصصی سازه و خاک" },
+      { title: "نرم‌افزارهای تخصصی", desc: "یادگیری ابزارهای طراحی و تحلیل" },
+      { title: "کارآموزی و تجربه کارگاهی", desc: "آشنایی با اجرای واقعی پروژه‌ها" },
+      { title: "ورود به نظام مهندسی", desc: "آزمون و دریافت پروانه" },
+      { title: "تخصص و پایه‌های بالاتر", desc: "تجربه و ارتقای پایه" }
+    ],
+    challenges: ["مسئولیت ایمنی", "شرایط کارگاهی", "وابستگی به وضعیت اقتصادی"],
+    sources: "سازمان نظام مهندسی ساختمان و منابع دانشگاهی مهندسی عمران"
+  },
+  {
+    id: "hr-specialist",
+    title: "کارشناس منابع انسانی",
+    category: "کسب‌وکار",
+    short: "جذب، نگهداشت و توسعه نیروی انسانی سازمان",
+    description: "کارشناس منابع انسانی در استخدام، آموزش، ارزیابی عملکرد و ایجاد محیط کاری سالم نقش دارد.",
+    relatedFields: ["مدیریت", "روان‌شناسی", "مدیریت منابع انسانی"],
+    skills: ["ارتباطات", "مصاحبه", "قوانین کار", "همدلی", "سازمان‌دهی"],
+    tools: ["نرم‌افزارهای HR", "لینکدین", "ابزارهای ارزیابی", "Excel"],
+    entry: "مدرک مرتبط یا تجربه در حوزه منابع انسانی. آشنایی با قانون کار ایران مهم است.",
+    market: "نیاز پایدار در سازمان‌های متوسط و بزرگ.",
+    remote: "تا حدی",
+    independent: "محدود (مشاوره)",
+    path: "کارشناس HR ← متخصص جذب یا آموزش ← مدیر منابع انسانی",
+    roadmap: [
+      { title: "آشنایی با اصول منابع انسانی", desc: "جذب، نگهداشت و توسعه" },
+      { title: "قانون کار", desc: "آشنایی با مقررات کار و تأمین اجتماعی" },
+      { title: "مهارت مصاحبه و ارزیابی", desc: "تکنیک‌های جذب نیروی مناسب" },
+      { title: "تجربه عملی", desc: "کار در واحد منابع انسانی" },
+      { title: "تخصص‌گرایی", desc: "تمرکز روی جذب، آموزش یا جبران خدمات" }
+    ],
+    challenges: ["تعارض‌های سازمانی", "تصمیم‌های سخت پرسنلی", "نیاز به بی‌طرفی"],
+    sources: "قانون کار جمهوری اسلامی ایران و منابع مدیریت منابع انسانی"
+  }
 ];
 
-const jobMeta = {'برنامه\u200cنویس نرم\u200cافزار': ['علوم کامپیوتر، مهندسی نرم\u200cافزار یا رشته\u200cهای مرتبط؛ نمونه\u200cکار و مهارت اهمیت زیادی دارند و مدرک همیشه الزام نیست.', '۲۵ تا ۹۰+ میلیون تومان'], 'طراح گرافیک': ['گرافیک، ارتباط تصویری، هنر یا مسیر نمونه\u200cکارمحور؛ مدرک الزام همیشگی نیست.', '۱۵ تا ۵۵+ میلیون تومان'], 'متخصص امنیت سایبری': ['کامپیوتر، فناوری اطلاعات، شبکه یا رشته مرتبط؛ تجربه عملی دفاعی و گواهی\u200cها مزیت\u200cاند.', '۲۵ تا ۸۰+ میلیون تومان'], 'کارشناس هوش مصنوعی': ['علوم کامپیوتر، مهندسی کامپیوتر، ریاضی یا آمار؛ مهارت برنامه\u200cنویسی و دانش تخصصی مهم\u200cاند.', '۳۰ تا ۱۰۰+ میلیون تومان'], 'مهندس عمران': ['کارشناسی مهندسی عمران برای بسیاری از نقش\u200cهای مهندسی؛ صلاحیت\u200cها بسته به کار متفاوت است.', '۲۰ تا ۶۰+ میلیون تومان'], 'مهندس برق': ['کارشناسی مهندسی برق یا رشته مرتبط؛ تخصص و تجربه اهمیت دارد.', '۲۰ تا ۶۵+ میلیون تومان'], 'پزشک': ['مدرک پزشکی و مجوز رسمی؛ تخصص نیازمند دوره و شرایط مربوط است.', '۴۰ تا ۱۵۰+ میلیون تومان'], 'پرستار': ['کارشناسی پرستاری و شرایط صلاحیت حرفه\u200cای طبق مقررات.', '۲۰ تا ۵۰+ میلیون تومان'], 'حسابدار': ['حسابداری، مدیریت مالی یا رشته مرتبط؛ تجربه و گواهی تخصصی مزیت است.', '۱۸ تا ۵۵+ میلیون تومان'], 'معلم': ['رشته آموزشی مرتبط و مسیر صلاحیت/استخدام طبق مقررات.', '۱۸ تا ۵۰+ میلیون تومان'], 'بازاریاب دیجیتال': ['بازاریابی، مدیریت، ارتباطات یا رشته مرتبط؛ نمونه\u200cکار و مهارت مهم\u200cاند.', '۲۰ تا ۶۰+ میلیون تومان'], 'کارشناس منابع انسانی': ['مدیریت، منابع انسانی، روان\u200cشناسی یا رشته مرتبط؛ تجربه و قوانین کار مهم\u200cاند.', '۲۰ تا ۵۵+ میلیون تومان'], 'کارشناس کشاورزی': ['کشاورزی، علوم گیاهی، خاک یا باغبانی؛ برخی نقش\u200cها تجربه میدانی می\u200cخواهند.', '۱۸ تا ۵۰+ میلیون تومان'], 'طراح رابط کاربری': ['طراحی، گرافیک، هنر یا مسیر مهارت\u200cمحور؛ نمونه\u200cکار اهمیت دارد.', '۲۰ تا ۷۰+ میلیون تومان'], 'تحلیلگر داده': ['آمار، علوم داده، کامپیوتر، ریاضی یا اقتصاد؛ SQL و تحلیل داده اهمیت دارند.', '۲۵ تا ۷۵+ میلیون تومان'], 'روان\u200cشناس': ['روان\u200cشناسی و صلاحیت\u200cهای لازم برای خدمات تخصصی طبق مقررات؛ مدرک پایه به\u200cتنهایی مجوز همه خدمات نیست.', '۲۰ تا ۷۰+ میلیون تومان'], 'معمار': ['کارشناسی معماری یا مسیر مرتبط؛ مجوزها برای فعالیت\u200cهای مشخص لازم\u200cاند.', '۲۰ تا ۶۵+ میلیون تومان'], 'مهندس مکانیک': ['کارشناسی مهندسی مکانیک یا رشته مرتبط.', '۲۰ تا ۶۵+ میلیون تومان'], 'مدیر پروژه': ['رشته\u200cهای گوناگون؛ مدرک مرتبط با صنعت، تجربه و آموزش مدیریت پروژه مهم\u200cاند.', '۳۰ تا ۹۰+ میلیون تومان'], 'مترجم': ['زبان، ترجمه یا رشته تخصصی مرتبط؛ توانایی زبان و نمونه\u200cکار تعیین\u200cکننده\u200cاند.', '۱۵ تا ۵۰+ میلیون تومان'], 'تولیدکننده محتوا': ['رسانه، ارتباطات، ادبیات یا هنر؛ نمونه\u200cکار و مهارت مهم\u200cتر از مدرک واحد است.', '۱۵ تا ۵۵+ میلیون تومان'], 'مدیر فروش': ['مدیریت، کسب\u200cوکار یا رشته مرتبط؛ تجربه فروش و هدایت تیم مهم است.', '۲۵ تا ۸۰+ میلیون تومان'], 'کارشناس آزمایشگاه': ['علوم آزمایشگاهی، شیمی، زیست یا رشته مرتبط؛ صلاحیت متناسب با آزمایشگاه لازم است.', '۲۰ تا ۵۵+ میلیون تومان'], 'دامپزشک': ['مدرک دامپزشکی و مجوزهای رسمی حرفه\u200cای.', '۲۵ تا ۸۰+ میلیون تومان'], 'مهندس صنایع': ['کارشناسی مهندسی صنایع یا رشته مرتبط.', '۲۵ تا ۷۰+ میلیون تومان'], 'متخصص شبکه': ['کامپیوتر، فناوری اطلاعات یا شبکه؛ مهارت عملی مزیت است.', '۲۰ تا ۶۰+ میلیون تومان'], 'توسعه\u200cدهنده بازی': ['کامپیوتر، نرم\u200cافزار، هنر دیجیتال یا مسیر نمونه\u200cکارمحور؛ موتور بازی و کدنویسی مهم\u200cاند.', '۲۰ تا ۷۰+ میلیون تومان'], 'متخصص UX': ['طراحی، روان\u200cشناسی، تعامل انسان و رایانه یا رشته مرتبط؛ نمونه\u200cکار مهم است.', '۲۰ تا ۷۰+ میلیون تومان'], 'کارشناس محیط\u200cزیست': ['محیط\u200cزیست، زیست\u200cشناسی، منابع طبیعی یا رشته مرتبط.', '۱۸ تا ۵۵+ میلیون تومان'], 'کارشناس لجستیک': ['مدیریت، مهندسی صنایع، زنجیره تأمین یا رشته مرتبط.', '۲۰ تا ۶۰+ میلیون تومان'], 'فیلم\u200cبردار/تدوینگر': ['رسانه، سینما، هنر یا مسیر نمونه\u200cکارمحور.', '۱۸ تا ۶۰+ میلیون تومان']};
-const fields=[
-["علوم کامپیوتر","الگوریتم، برنامه‌نویسی، نظریه و محاسبات","برنامه‌نویسی، ریاضی، تحلیل","الگوریتم، ساختمان داده، ریاضی","کارشناسی و تحصیلات تکمیلی","نرم‌افزار، داده، هوش مصنوعی، شبکه","پژوهش و تخصص؛ مسیرهای متنوع","پروژه‌محور و گسترده؛ نیاز به تمرین","ریاضی/انتزاع و یادگیری مداوم"],
-["مهندسی نرم‌افزار","طراحی و ساخت سامانه‌های نرم‌افزاری","برنامه‌نویسی، همکاری، طراحی","برنامه‌سازی، مهندسی نرم‌افزار، پایگاه داده","کارشناسی و بالاتر","توسعه‌دهنده، آزمون، مدیریت پروژه","تخصص و تحصیلات تکمیلی","نمونه‌کار و مهارت مهم","پروژه‌های گروهی و تغییر فناوری"],
-["مهندسی برق","سامانه‌های الکتریکی، الکترونیکی و انرژی","ریاضی، مدار، آزمایش","مدار، الکترونیک، کنترل","کارشناسی و بالاتر","مهندس برق، کنترل، الکترونیک","تخصص/پژوهش","صنعتی و پژوهشی","کار آزمایشگاهی و ریاضی"],
-["مهندسی عمران","ساخت و زیرساخت","تحلیل، طراحی، ایمنی","سازه، مصالح، خاک، نقشه","کارشناسی و بالاتر","مهندس، اجرا، طراحی","تخصص و پژوهش","وابسته به پروژه و منطقه","مسئولیت ایمنی و پروژه"],
-["مهندسی مکانیک","سامانه‌های مکانیکی و طراحی","ریاضی، طراحی، تحلیل","ترمودینامیک، طراحی، سیالات","کارشناسی و بالاتر","طراحی، تولید، انرژی","تخصص","صنعتی و پروژه‌ای","تحلیل و کار فنی"],
-["حسابداری","ثبت و گزارش مالی","دقت، تحلیل، قوانین","حسابداری، مالیات، حسابرسی","کارشناسی و بالاتر","حسابدار، حسابرس، تحلیل","تخصص و گواهی‌ها","در صنایع مختلف","قواعد و مسئولیت مالی"],
-["مدیریت","برنامه‌ریزی و هدایت سازمان","ارتباط، تحلیل، تصمیم","اقتصاد، سازمان، مدیریت","کارشناسی و بالاتر","مدیریت، فروش، منابع انسانی","MBA/تحصیلات تکمیلی","بین حوزه‌ها قابل انتقال","نیاز به تجربه و مهارت"],
-["روان‌شناسی","مطالعه رفتار و ذهن","پژوهش، ارتباط، اخلاق","روان‌شناسی عمومی، آمار، روش تحقیق","کارشناسی تا دکتری","پژوهش، آموزش، خدمات تخصصی","تحصیلات تکمیلی","صلاحیت قانونی در برخی فعالیت‌ها","مطالعه و مسئولیت حرفه‌ای"],
-["پزشکی","دانش و خدمات پزشکی","علوم، اخلاق، ارتباط","علوم پایه پزشکی، بالینی","مسیر حرفه‌ای و تخصص","پزشک و تخصص‌های پزشکی","تخصص/فلوشیپ","مسیر طولانی رسمی","مسئولیت و آموزش سنگین"],
-["پرستاری","مراقبت سلامت","ارتباط، دانش، مراقبت","مراقبت، آناتومی، داروشناسی","کارشناسی و بالاتر","پرستار و تخصص‌های مراقبت","تخصص/تحصیلات تکمیلی","نیازمند صلاحیت","کار عملی و مسئولیت"],
-["معماری","طراحی محیط و ساختمان","طراحی، تحلیل، ارتباط","طراحی، تاریخ، سازه","کارشناسی و بالاتر","معمار، طراحی، BIM","تخصص","نمونه‌کار و پروژه","استودیو و بازنگری طرح"],
-["گرافیک","ارتباط بصری","خلاقیت، ترکیب‌بندی، رنگ","طراحی، تصویر، تایپوگرافی","هنرستان/دانشگاه/مسیرهای متنوع","طراح، تصویرگر، برند","تخصص و نمونه‌کار","بازار پروژه‌ای متنوع","بازخورد و مهارت نرم‌افزار"],
-["علوم زیستی","مطالعه حیات و سامانه‌های زیستی","تحلیل، آزمایش، پژوهش","زیست، ژنتیک، آمار","کارشناسی و بالاتر","پژوهش، آزمایشگاه، آموزش","پژوهش و تحصیلات تکمیلی","تخصص و تجربه آزمایشگاهی","آزمایش و پژوهش"],
-["علوم داده/آمار","تحلیل داده و مدل‌سازی","ریاضی، تحلیل، برنامه‌نویسی","آمار، احتمال، داده","کارشناسی و بالاتر","تحلیلگر، پژوهش، داده","تحصیلات تکمیلی","پروژه و مهارت","ریاضی و یادگیری ابزار"],
-["کشاورزی","تولید و منابع کشاورزی","علوم، مشاهده، مدیریت","خاک، گیاه، آب، تولید","کارشناسی و بالاتر","کارشناس، پژوهش، مدیریت مزرعه","تخصص","میدانی و منطقه‌ای","کار میدانی"],
-["هنر و رسانه","تولید و تحلیل آثار رسانه‌ای","خلاقیت، پژوهش، ارتباط","رسانه، هنر، تولید","متنوع","محتوا، تدوین، تولید","تخصص","نمونه‌کار محور","پروژه و رقابت"]
+const fields = [
+  {
+    id: "computer-eng",
+    title: "مهندسی کامپیوتر",
+    short: "طراحی و توسعه سیستم‌های نرم‌افزاری و سخت‌افزاری",
+    description: "رشته مهندسی کامپیوتر به طراحی، پیاده‌سازی و نگهداری سیستم‌های کامپیوتری می‌پردازد و پایه‌ای قوی برای مشاغل فناوری فراهم می‌کند.",
+    specialties: ["نرم‌افزار", "سخت‌افزار", "هوش مصنوعی", "شبکه", "امنیت"],
+    skills: ["برنامه‌نویسی", "الگوریتم", "ریاضی", "تفکر منطقی", "کار تیمی"],
+    mainCourses: ["برنامه‌نویسی", "ساختمان داده", "سیستم‌عامل", "پایگاه داده", "هوش مصنوعی", "شبکه"],
+    degrees: ["کارشناسی", "کارشناسی ارشد", "دکتری"],
+    relatedJobs: ["برنامه‌نویس نرم‌افزار", "متخصص هوش مصنوعی", "متخصص امنیت سایبری", "طراح UI/UX"],
+    furtherStudy: "امکان ادامه در هوش مصنوعی، امنیت، نرم‌افزار و رشته‌های بین‌رشته‌ای",
+    jobOpportunities: "بازار کار نسبتاً خوب در حوزه فناوری، امکان دورکاری و فریلنسری",
+    pros: ["مهارت‌های کاربردی", "تنوع شغلی", "امکان کار بین‌المللی"],
+    cons: ["رقابت بالا", "نیاز به یادگیری مداوم", "نشست طولانی"],
+    sources: "دفترچه‌های سازمان سنجش و برنامه‌های درسی دانشگاه‌ها"
+  },
+  {
+    id: "computer-science",
+    title: "علوم کامپیوتر",
+    short: "مبانی نظری و علمی محاسبات و الگوریتم‌ها",
+    description: "علوم کامپیوتر بیشتر بر جنبه‌های نظری، الگوریتم‌ها و مبانی علمی محاسبات تمرکز دارد و پایه‌ای عالی برای پژوهش و حوزه‌های پیشرفته است.",
+    specialties: ["الگوریتم", "هوش مصنوعی", "نظریه محاسبه", "علوم داده"],
+    skills: ["تفکر انتزاعی", "ریاضیات", "برنامه‌نویسی", "تحلیل"],
+    mainCourses: ["ریاضیات گسسته", "الگوریتم", "نظریه زبان‌ها", "هوش مصنوعی", "یادگیری ماشین"],
+    degrees: ["کارشناسی", "ارشد", "دکتری"],
+    relatedJobs: ["متخصص هوش مصنوعی", "کارشناس تحلیل داده", "پژوهشگر", "برنامه‌نویس"],
+    furtherStudy: "مسیر قوی برای تحصیلات تکمیلی و پژوهش",
+    jobOpportunities: "مناسب برای نقش‌های تحلیلی و پژوهشی در فناوری",
+    pros: ["پایه نظری قوی", "انعطاف برای حوزه‌های جدید"],
+    cons: ["کمتر عملی نسبت به مهندسی در برخی دروس"],
+    sources: "برنامه‌های درسی دانشگاهی علوم کامپیوتر"
+  },
+  {
+    id: "electrical",
+    title: "مهندسی برق",
+    short: "طراحی و توسعه سیستم‌های الکتریکی و الکترونیکی",
+    description: "مهندسی برق شامل قدرت، الکترونیک، کنترل و مخابرات است و در صنایع مختلف کاربرد دارد.",
+    specialties: ["قدرت", "الکترونیک", "کنترل", "مخابرات"],
+    skills: ["ریاضی قوی", "تحلیل مدار", "شبیه‌سازی", "حل مسئله"],
+    mainCourses: ["مدارهای الکتریکی", "الکترونیک", "ماشین‌های الکتریکی", "کنترل", "مخابرات"],
+    degrees: ["کارشناسی", "ارشد", "دکتری"],
+    relatedJobs: ["مهندس برق", "مهندس کنترل", "مهندس الکترونیک"],
+    furtherStudy: "تخصص در قدرت، الکترونیک یا کنترل",
+    jobOpportunities: "صنایع، نیروگاه‌ها، شرکت‌های پیمانکاری و تولیدی",
+    pros: ["پایه محکم مهندسی", "تنوع گرایش"],
+    cons: ["دروس سنگین", "وابستگی به وضعیت صنعتی"],
+    sources: "برنامه‌های درسی مهندسی برق"
+  },
+  {
+    id: "civil",
+    title: "مهندسی عمران",
+    short: "طراحی و اجرای سازه‌ها و پروژه‌های زیربنایی",
+    description: "مهندسی عمران با طراحی و ساخت محیط ساخته‌شده سروکار دارد؛ از ساختمان تا راه‌ها و پل‌ها.",
+    specialties: ["سازه", "خاک و پی", "راه و ترابری", "مدیریت ساخت"],
+    skills: ["محاسبات", "نقشه‌خوانی", "مدیریت پروژه", "نرم‌افزارهای مهندسی"],
+    mainCourses: ["مقاومت مصالح", "تحلیل سازه", "خاک", "بتن آرمه", "فولاد"],
+    degrees: ["کارشناسی", "ارشد", "دکتری"],
+    relatedJobs: ["مهندس عمران", "ناظر ساختمان", "مدیر پروژه عمرانی"],
+    furtherStudy: "گرایش‌های سازه، زلزله، مدیریت ساخت و غیره"],
+    jobOpportunities: "وابسته به پروژه‌های عمرانی و ساخت‌وساز",
+    pros: ["تأثیر ملموس در محیط", "امکان فعالیت مستقل"],
+    cons: ["شرایط کارگاهی", "وابستگی به رکود یا رونق ساخت"],
+    sources: "سازمان نظام مهندسی و برنامه‌های دانشگاهی"
+  },
+  {
+    id: "accounting",
+    title: "حسابداری",
+    short: "ثبت، تحلیل و گزارش‌گیری اطلاعات مالی",
+    description: "رشته حسابداری مهارت‌های لازم برای مدیریت اطلاعات مالی سازمان‌ها و رعایت قوانین را آموزش می‌دهد.",
+    specialties: ["حسابداری مالی", "حسابرسی", "مالیات", "حسابداری مدیریت"],
+    skills: ["دقت", "تحلیل", "آشنایی با قوانین", "نرم‌افزارهای مالی"],
+    mainCourses: ["اصول حسابداری", "حسابداری میانه", "حسابرسی", "مالیات", "حسابداری صنعتی"],
+    degrees: ["کاردانی", "کارشناسی", "ارشد"],
+    relatedJobs: ["حسابدار", "حسابرس", "کارشناس مالیاتی", "مدیر مالی"],
+    furtherStudy: "حسابرسی، مدیریت مالی یا مالیات",
+    jobOpportunities: "تقریباً در همه سازمان‌ها نیاز وجود دارد",
+    pros: ["بازار کار پایدار", "امکان کار مستقل"],
+    cons: ["یکنواختی نسبی", "فشار در دوره‌های مالیاتی"],
+    sources: "برنامه‌های درسی حسابداری و سازمان امور مالیاتی"
+  },
+  {
+    id: "nursing",
+    title: "پرستاری",
+    short: "مراقبت علمی و انسانی از بیماران",
+    description: "رشته پرستاری دانش و مهارت مراقبت از بیماران را در سطوح مختلف سلامت آموزش می‌دهد.",
+    specialties: ["پرستاری داخلی-جراحی", "کودکان", "روان", "ویژه"],
+    skills: ["مراقبت بالینی", "همدلی", "کار تیمی", "تصمیم‌گیری سریع"],
+    mainCourses: ["آناتومی", "فیزیولوژی", "مراقبت‌های پرستاری", "داروشناسی", "کارآموزی بالینی"],
+    degrees: ["کارشناسی", "ارشد", "دکتری"],
+    relatedJobs: ["پرستار", "پرستار تخصصی", "مدیریت پرستاری"],
+    furtherStudy: "گرایش‌های تخصصی پرستاری و مدیریت",
+    jobOpportunities: "بیمارستان‌ها و مراکز درمانی (نیاز بالا)",
+    pros: ["تأثیر مستقیم بر زندگی افراد", "حس مفید بودن"],
+    cons: ["شیفت‌های سخت", "فشار روحی و جسمی"],
+    sources: "وزارت بهداشت و برنامه‌های دانشکده‌های پرستاری"
+  },
+  {
+    id: "psychology",
+    title: "روان‌شناسی",
+    short: "مطالعه رفتار و فرآیندهای ذهنی انسان",
+    description: "روان‌شناسی به درک رفتار، شناخت و هیجانات انسان می‌پردازد و کاربردهای بالینی، تربیتی و سازمانی دارد.",
+    specialties: ["بالینی", "تربیتی", "صنعتی-سازمانی", "عمومی"],
+    skills: ["گوش دادن فعال", "همدلی", "تحلیل", "اخلاق حرفه‌ای"],
+    mainCourses: ["روان‌شناسی عمومی", "رشد", "بالینی", "آمار", "روش تحقیق"],
+    degrees: ["کارشناسی", "ارشد", "دکتری (برای فعالیت بالینی حرفه‌ای)"],
+    relatedJobs: ["مشاور", "روان‌شناس (با مدارک لازم)", "کارشناس منابع انسانی", "پژوهشگر"],
+    furtherStudy: "برای فعالیت بالینی معمولاً ارشد و مجوز لازم است",
+    jobOpportunities: "مراکز مشاوره، مدارس، سازمان‌ها (بسته به تخصص و مجوز)",
+    pros: ["کمک به دیگران", "تنوع حوزه‌های کاری"],
+    cons: ["نیاز به تحصیلات تکمیلی برای بسیاری از نقش‌ها", "مسئولیت اخلاقی بالا"],
+    sources: "سازمان نظام روان‌شناسی و برنامه‌های دانشگاهی"
+  },
+  {
+    id: "management",
+    title: "مدیریت بازرگانی / مدیریت",
+    short: "برنامه‌ریزی، سازمان‌دهی و هدایت منابع سازمان",
+    description: "رشته مدیریت مهارت‌های اداره سازمان، بازاریابی، منابع انسانی و تصمیم‌گیری را آموزش می‌دهد.",
+    specialties: ["بازاریابی", "منابع انسانی", "مالی", "عملیات"],
+    skills: ["رهبری", "تصمیم‌گیری", "ارتباطات", "تحلیل", "برنامه‌ریزی"],
+    mainCourses: ["اصول مدیریت", "بازاریابی", "حسابداری مدیریت", "منابع انسانی", "اقتصاد"],
+    degrees: ["کارشناسی", "ارشد (MBA)", "دکتری"],
+    relatedJobs: ["کارشناس منابع انسانی", "متخصص بازاریابی دیجیتال", "مدیر پروژه", "کارشناس فروش"],
+    furtherStudy: "MBA و تخصص‌های مدیریتی",
+    jobOpportunities: "تنوع بالا در بخش خصوصی و دولتی",
+    pros: ["انعطاف شغلی", "مهارت‌های قابل انتقال"],
+    cons: ["رقابت", "نیاز به تجربه عملی علاوه بر مدرک"],
+    sources: "برنامه‌های درسی مدیریت و منابع کسب‌وکار"
+  }
 ];
-const cats=[...new Set(jobs.map(j=>j[1]))];
-function show(id){closeDetail();document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'))}
-function safe(s){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
 
-const jobExplanations={"برنامه‌نویس نرم‌افزار": "برنامه‌نویس نرم‌افزار نیازها را به برنامه‌ها و سامانه‌های قابل استفاده تبدیل می‌کند؛ کد می‌نویسد، خطاها را پیدا می‌کند، قابلیت‌ها را آزمایش می‌کند و با اعضای تیم برای نگهداری و بهبود محصول همکاری دارد.", "طراح گرافیک": "طراح گرافیک با تصویر، رنگ، نوشتار و چیدمان پیام را روشن و جذاب منتقل می‌کند. کار او می‌تواند طراحی هویت بصری، پوستر، بسته‌بندی، محتوای دیجیتال و تبلیغات باشد.", "متخصص امنیت سایبری": "متخصص امنیت سایبری به شناسایی و کاهش خطرهای امنیتی سامانه‌ها کمک می‌کند؛ بررسی تنظیمات، پایش رخدادها، مستندسازی و آموزش امنیتی از کارهای رایج این حوزه‌اند.", "کارشناس هوش مصنوعی": "این متخصص روی ساخت، ارزیابی یا کاربرد سامانه‌های هوشمند کار می‌کند. شناخت داده، برنامه‌نویسی، روش‌های آماری و ارزیابی مسئولانه نتایج اهمیت دارند.", "مهندس عمران": "مهندس عمران در طراحی، ساخت یا نگهداری سازه‌ها و زیرساخت‌ها مشارکت دارد؛ از محاسبه و نقشه‌خوانی تا هماهنگی اجرا، کنترل کیفیت و توجه به ایمنی.", "مهندس برق": "مهندس برق با مدارها، سامانه‌های انرژی، کنترل یا الکترونیک سروکار دارد و بسته به تخصص، طراحی، آزمایش، نگهداری یا عیب‌یابی انجام می‌دهد.", "پزشک": "پزشک با آموزش رسمی و مجوز حرفه‌ای، وضعیت سلامت را ارزیابی می‌کند، درباره تشخیص و درمان تصمیم می‌گیرد و برای مراقبت از بیمار با تیم درمان همکاری دارد.", "پرستار": "پرستار مراقبت پیوسته از بیمار، پایش وضعیت، آموزش و هماهنگی با تیم درمان را انجام می‌دهد؛ دانش، ارتباط و مسئولیت‌پذیری در این کار مهم‌اند.", "حسابدار": "حسابدار تراکنش‌ها و اسناد مالی را ثبت و بررسی می‌کند، گزارش تهیه می‌کند و به رعایت رویه‌ها و قوانین مالی کمک می‌کند.", "معلم": "معلم برای یادگیری دانش‌آموزان برنامه‌ریزی می‌کند، درس را ارائه می‌دهد، پیشرفت را ارزیابی می‌کند و با توجه به تفاوت‌های یادگیری، روش آموزش را تنظیم می‌کند.", "بازاریاب دیجیتال": "بازاریاب دیجیتال برای معرفی محصولات یا خدمات از کانال‌های آنلاین استفاده می‌کند، محتوا و کمپین را برنامه‌ریزی می‌کند و نتیجه را با داده‌ها می‌سنجد.", "کارشناس منابع انسانی": "این کارشناس در جذب نیرو، آموزش، فرایندهای کارکنان، ارتباطات سازمانی و اجرای سیاست‌ها همکاری می‌کند و باید محرمانگی و قوانین را رعایت کند.", "کارشناس کشاورزی": "کارشناس کشاورزی به بهبود تولید و مدیریت منابع کمک می‌کند؛ بررسی خاک و گیاه، روش‌های کشت، آبیاری و مشاوره میدانی بسته به نقش.", "طراح رابط کاربری": "طراح رابط کاربری ظاهر و اجزای تعامل یک محصول دیجیتال را طراحی می‌کند تا استفاده از آن روشن، سازگار و قابل دسترس باشد.", "تحلیلگر داده": "تحلیلگر داده داده‌ها را پاک‌سازی و بررسی می‌کند، الگوها را می‌یابد و با نمودار و گزارش به تصمیم‌گیری کمک می‌کند.", "روان‌شناس": "روان‌شناس رفتار و فرایندهای ذهنی را مطالعه می‌کند و بسته به آموزش و صلاحیت، در پژوهش، آموزش، ارزیابی یا خدمات تخصصی فعالیت می‌کند.", "معمار": "معمار فضاهای ساختمانی را با توجه به نیاز کاربران، زیبایی، کارکرد، ضوابط و محدودیت‌ها طراحی و با تیم پروژه هماهنگ می‌کند.", "مهندس مکانیک": "مهندس مکانیک سامانه‌ها و تجهیزات مکانیکی را طراحی، تحلیل، آزمایش یا بهبود می‌دهد؛ از تولید و انرژی تا تهویه و ماشین‌آلات.", "مدیر پروژه": "مدیر پروژه هدف‌ها، زمان‌بندی، منابع، ریسک‌ها و ارتباطات را هماهنگ می‌کند تا کار تیم در چارچوب توافق‌شده پیش برود.", "مترجم": "مترجم معنا و لحن متن یا گفتار را با توجه به زمینه، مخاطب و تفاوت‌های فرهنگی میان زبان‌ها منتقل می‌کند.", "تولیدکننده محتوا": "تولیدکننده محتوا برای مخاطب مشخص، متن، تصویر، صوت یا ویدئو می‌سازد؛ تحقیق، برنامه‌ریزی، انتشار و بازبینی بخشی از فرایند است.", "مدیر فروش": "مدیر فروش برنامه فروش را تنظیم می‌کند، عملکرد تیم را پیگیری می‌کند، به مشتریان و بازار توجه دارد و برای بهبود روند فروش تصمیم می‌گیرد.", "کارشناس آزمایشگاه": "کارشناس آزمایشگاه نمونه‌ها و آزمون‌ها را طبق روش‌های معتبر انجام می‌دهد، نتایج را ثبت می‌کند و ایمنی و کیفیت را رعایت می‌کند.", "دامپزشک": "دامپزشک سلامت حیوانات را ارزیابی و درمان می‌کند، درباره پیشگیری و مراقبت راهنمایی می‌دهد و در چارچوب مجوز حرفه‌ای فعالیت دارد.", "مهندس صنایع": "مهندس صنایع فرایندها را بررسی و بهبود می‌دهد تا کیفیت، بهره‌وری، زمان و منابع بهتر مدیریت شوند؛ تحلیل و همکاری با تیم‌ها ضروری است.", "متخصص شبکه": "متخصص شبکه در راه‌اندازی، پایش، نگهداری و عیب‌یابی شبکه‌های رایانه‌ای و مستندسازی آن‌ها مشارکت دارد.", "توسعه‌دهنده بازی": "توسعه‌دهنده بازی بخش‌های فنی یا تعاملی بازی را پیاده‌سازی می‌کند؛ کدنویسی، آزمون، رفع خطا و همکاری با هنرمندان و طراحان از کارهای رایج است.", "متخصص UX": "متخصص تجربه کاربر نیازها و مشکلات کاربران را پژوهش می‌کند و جریان‌ها و راهکارهایی پیشنهاد می‌دهد تا محصول آسان‌تر و مؤثرتر استفاده شود.", "کارشناس محیط‌زیست": "کارشناس محیط‌زیست وضعیت منابع و اثر فعالیت‌ها را بررسی می‌کند، داده میدانی جمع‌آوری می‌کند و گزارش یا راهکار کاهش اثر ارائه می‌دهد.", "کارشناس لجستیک": "کارشناس لجستیک جریان کالا، موجودی، سفارش و حمل‌ونقل را هماهنگ می‌کند و به کارآمدی زنجیره تأمین کمک می‌کند.", "فیلم‌بردار/تدوینگر": "فیلم‌بردار/تدوینگر تصویر و صدا را ثبت یا تدوین می‌کند، روایت تصویری می‌سازد و خروجی را برای رسانه یا مخاطب موردنظر آماده می‌کند."};
-const fieldExplanations={"علوم کامپیوتر": "این رشته مبانی محاسبه و حل مسئله را بررسی می‌کند؛ از الگوریتم و ساختمان داده تا نظریه، سیستم‌ها و برنامه‌نویسی. برای کسانی مناسب است که از تفکر منطقی و یادگیری پیوسته لذت می‌برند.", "مهندسی نرم‌افزار": "تمرکز این رشته بر طراحی، ساخت، آزمون و نگهداری نرم‌افزار در پروژه‌های واقعی است؛ همکاری تیمی، کیفیت، نیازسنجی و مدیریت تغییر هم بخشی از آن‌اند.", "مهندسی برق": "دانشجویان با مدار، الکترونیک، کنترل، مخابرات یا انرژی آشنا می‌شوند. درس‌های ریاضی و آزمایشگاهی و حل مسئله نقش مهمی دارند.", "مهندسی عمران": "این رشته طراحی و ساخت زیرساخت‌ها و سازه‌ها را پوشش می‌دهد؛ تحلیل، مصالح، خاک، سازه، اجرا و ایمنی از محورهای مهم آن هستند.", "مهندسی مکانیک": "در این رشته حرکت، انرژی، طراحی و ساخت سامانه‌های مکانیکی بررسی می‌شوند؛ درس‌هایی مانند مکانیک، سیالات، ترمودینامیک و طراحی کاربرد دارند.", "حسابداری": "حسابداری شیوه ثبت، طبقه‌بندی، تحلیل و گزارش اطلاعات مالی را آموزش می‌دهد و با قوانین، کنترل و تصمیم‌گیری مالی پیوند دارد.", "مدیریت": "مدیریت به برنامه‌ریزی، سازمان‌دهی، هدایت و ارزیابی فعالیت‌های سازمان می‌پردازد؛ مهارت ارتباط، تحلیل و تصمیم‌گیری در آن کاربردی است.", "روان‌شناسی": "این رشته رفتار و فرایندهای ذهنی را با روش‌های علمی مطالعه می‌کند؛ آمار، روش تحقیق، نظریه‌ها و اخلاق حرفه‌ای اهمیت دارند.", "پزشکی": "آموزش پزشکی دانش پایه و بالینی را برای ارزیابی، پیشگیری و مراقبت درمانی فراهم می‌کند. مسیر آموزش و مجوز حرفه‌ای طولانی و رسمی است.", "پرستاری": "پرستاری دانش مراقبت، پایش، آموزش بیمار و همکاری در تیم سلامت را ترکیب می‌کند و به مهارت عملی و مسئولیت حرفه‌ای نیاز دارد.", "معماری": "معماری طراحی محیط و ساختمان را با توجه به عملکرد، تجربه کاربران، زیبایی، ضوابط و مسائل فنی بررسی می‌کند؛ پروژه‌های طراحی و نقد طرح بخش مهمی از آموزش‌اند.", "گرافیک": "گرافیک ارتباط پیام از راه تصویر، رنگ، نوشتار و ترکیب‌بندی را آموزش می‌دهد؛ تمرین و نمونه‌کار در پیشرفت مهارت نقش پررنگ دارند.", "علوم زیستی": "علوم زیستی ساختار و عملکرد موجودات زنده و فرایندهای حیات را مطالعه می‌کند؛ آزمایش، مشاهده، آمار و پژوهش از مهارت‌های مهم‌اند.", "علوم داده/آمار": "این حوزه با روش‌های آماری و ابزارهای محاسباتی داده را تحلیل می‌کند و به مدل‌سازی، تفسیر و تصمیم‌گیری کمک می‌کند.", "کشاورزی": "رشته کشاورزی تولید گیاهی و دامی، خاک، آب و مدیریت منابع را بررسی می‌کند و می‌تواند ترکیبی از آموزش علمی و کار میدانی باشد.", "هنر و رسانه": "این حوزه تولید و تحلیل آثار بصری، صوتی و رسانه‌ای را پوشش می‌دهد؛ خلاقیت، پژوهش، مهارت فنی و شناخت مخاطب اهمیت دارند."};
-function renderJobs(){let q=(document.getElementById('jobSearch')?.value||'').toLowerCase(),c=document.getElementById('jobCat')?.value||'';let list=jobs.filter(j=>(!c||j[1]===c)&&j.join(' ').toLowerCase().includes(q));document.getElementById('jobCards').innerHTML=list.map(j=>`<article class="card"><h3>${safe(j[0])}</h3><span class="tag">${safe(j[1])}</span><p>${safe(j[2])}</p><button onclick="jobDetail('${safe(j[0])}')">پرونده کامل</button><button onclick="selectCompare('${safe(j[0])}')">افزودن به مقایسه</button></article>`).join('')||'<p>نتیجه‌ای پیدا نشد.</p>'}
-function jobDetail(n){
- let j=jobs.find(x=>x[0]===n),m=jobMeta[n]||['اطلاعات در حال تکمیل','اطلاعات حقوق در دسترس نیست'];
- if(!j)return;
- let labels=['عنوان','حوزه','شرح وظایف','رشته‌های مرتبط','مهارت‌ها','ابزارها','شروع/شرایط ورود','فرصت‌ها و بازار کار','فعالیت مستقل/دورکاری','مسیر پیشرفت','منابع اولیه'];
- let salaryText=m[1]||'برای این شغل بازه قابل استناد در این نسخه ثبت نشده است.';
- let salaryHtml=`<article class="card"><h3>بازه تقریبی ماهانه</h3><p>${safe(salaryText)}</p></article>`;
- let html=`<div class="panel"><h2>${safe(j[0])}</h2><button onclick="closeDetail()">بستن پرونده</button><div class="detail"><h3>معرفی شغل</h3><p>${safe(jobExplanations[n]||j[2])}</p><h3>مدرک و رشته تحصیلی پیشنهادی</h3><p>${safe(m[0])}</p><h3>حقوق تقریبی ماهانه (میلیون تومان)</h3>${salaryHtml}<p class="notice">این بازه‌ها تخمین اولیه‌اند و در این نسخه به داده رسمیِ تاریخ‌دار و منبع مستقل برای هر شغل متصل نشده‌اند؛ آن‌ها را قطعی تلقی نکنید. برای گزارش نهایی باید با آگهی‌های تازه، شهر، سابقه و نوع قرارداد راستی‌آزمایی شوند. تفاوت حقوق شهرها بدون داده معتبر محاسبه نشده است.</p>`;
- for(let i=2;i<j.length;i++)html+=`<h3>${labels[i]}</h3><p>${safe(j[i])}</p>`;
- html+=`<h3>منابع و یادداشت</h3><p>برای بازار کار و درآمد، آگهی‌های منطقه موردنظر را در تاریخ مشخص بررسی و مستند کنید.</p><p><a target="_blank" rel="noopener" href="https://www.onetonline.org/">O*NET</a> · <a target="_blank" rel="noopener" href="https://www.bls.gov/ooh/">BLS</a></p></div></div>`;
- closeDetail();let div=document.createElement('div');div.id='detailModal';div.innerHTML=html;document.querySelector('main').append(div);div.scrollIntoView({behavior:'smooth'});
+// سؤالات آزمون علاقه‌سنجی
+const quizQuestions = [
+  {
+    q: "بیشتر از چه نوع فعالیتی لذت می‌بری؟",
+    options: [
+      { text: "ساخت و تعمیر چیزها یا کار با ابزار و سیستم‌ها", scores: { tech: 2, engineering: 2 } },
+      { text: "طراحی، نقاشی یا خلق آثار بصری", scores: { design: 2, art: 1 } },
+      { text: "صحبت با دیگران و کمک به حل مشکلاتشان", scores: { social: 2, education: 1 } },
+      { text: "تحلیل اطلاعات و پیدا کردن الگوها", scores: { data: 2, tech: 1 } }
+    ]
+  },
+  {
+    q: "در وقت آزاد ترجیح می‌دهی چه کار کنی؟",
+    options: [
+      { text: "یادگیری یک مهارت فنی یا کدنویسی", scores: { tech: 2 } },
+      { text: "طراحی یا ویرایش عکس و ویدیو", scores: { design: 2 } },
+      { text: "مطالعه درباره رفتار انسان یا آموزش به دیگران", scores: { social: 2, education: 1 } },
+      { text: "کار با اعداد، نمودار یا داده‌ها", scores: { data: 2, business: 1 } }
+    ]
+  },
+  {
+    q: "کدام محیط کاری برایت جذاب‌تر است؟",
+    options: [
+      { text: "شرکت فناوری یا تیم نرم‌افزاری", scores: { tech: 2 } },
+      { text: "آژانس تبلیغاتی یا استودیو طراحی", scores: { design: 2 } },
+      { text: "مدرسه، بیمارستان یا مرکز مشاوره", scores: { social: 2, health: 1 } },
+      { text: "شرکت یا سازمان با بخش مالی و برنامه‌ریزی", scores: { business: 2 } }
+    ]
+  },
+  {
+    q: "وقتی با یک مشکل پیچیده روبه‌رو می‌شوی، معمولاً چه می‌کنی؟",
+    options: [
+      { text: "آن را به بخش‌های کوچک‌تر تقسیم و منطقی حل می‌کنم", scores: { tech: 2, engineering: 1 } },
+      { text: "به دنبال راه‌حل خلاقانه و متفاوت می‌گردم", scores: { design: 2 } },
+      { text: "با دیگران مشورت می‌کنم و از تجربه آن‌ها استفاده می‌کنم", scores: { social: 2 } },
+      { text: "داده‌ها و اطلاعات موجود را جمع و تحلیل می‌کنم", scores: { data: 2 } }
+    ]
+  },
+  {
+    q: "کدام مهارت را بیشتر دوست داری در خودت تقویت کنی؟",
+    options: [
+      { text: "برنامه‌نویسی یا کار با سیستم‌های فنی", scores: { tech: 2 } },
+      { text: "طراحی و ارتباط بصری", scores: { design: 2 } },
+      { text: "گوش دادن و راهنمایی دیگران", scores: { social: 2, education: 1 } },
+      { text: "تحلیل داده و تصمیم‌گیری بر اساس عدد", scores: { data: 2, business: 1 } }
+    ]
+  },
+  {
+    q: "در یک پروژه گروهی معمولاً چه نقشی می‌گیری؟",
+    options: [
+      { text: "بخش فنی و پیاده‌سازی را انجام می‌دهم", scores: { tech: 2, engineering: 1 } },
+      { text: "ظاهر و ارائه کار را طراحی می‌کنم", scores: { design: 2 } },
+      { text: "هماهنگی بین اعضا و رفع اختلاف‌ها", scores: { social: 2, business: 1 } },
+      { text: "جمع‌آوری اطلاعات و بررسی نتایج", scores: { data: 2 } }
+    ]
+  },
+  {
+    q: "کدام موضوع برایت جذاب‌تر است؟",
+    options: [
+      { text: "هوش مصنوعی و آینده فناوری", scores: { tech: 2 } },
+      { text: "هویت بصری برندها و طراحی محصول", scores: { design: 2 } },
+      { text: "سلامت روان و رشد فردی", scores: { social: 2, health: 1 } },
+      { text: "نحوه کار کسب‌وکارها و اقتصاد", scores: { business: 2 } }
+    ]
+  },
+  {
+    q: "ترجیح می‌دهی نتیجه کارت چگونه دیده شود؟",
+    options: [
+      { text: "یک سیستم یا برنامه که درست کار می‌کند", scores: { tech: 2, engineering: 1 } },
+      { text: "یک اثر زیبا که توجه جلب می‌کند", scores: { design: 2 } },
+      { text: "تأثیر مثبت روی زندگی یک نفر", scores: { social: 2, education: 1, health: 1 } },
+      { text: "یک گزارش یا تحلیل که تصمیم بهتری می‌سازد", scores: { data: 2, business: 1 } }
+    ]
+  },
+  {
+    q: "چقدر از کار کردن طولانی با کامپیوتر لذت می‌بری؟",
+    options: [
+      { text: "خیلی زیاد، کاملاً راحت هستم", scores: { tech: 2, data: 1 } },
+      { text: "متوسط، اگر خلاقانه باشد خوب است", scores: { design: 1 } },
+      { text: "ترجیح می‌دهم بیشتر با آدم‌ها باشم", scores: { social: 2, education: 1 } },
+      { text: "بستگی به نوع کار دارد", scores: { business: 1 } }
+    ]
+  },
+  {
+    q: "کدام مسیر یادگیری برایت جذاب‌تر است؟",
+    options: [
+      { text: "دوره‌های عملی و پروژه‌محور فنی", scores: { tech: 2 } },
+      { text: "تمرین طراحی و ساخت پورتفولیو", scores: { design: 2 } },
+      { text: "کارآموزی در محیط واقعی با افراد", scores: { social: 1, education: 1, health: 1 } },
+      { text: "ترکیب درس دانشگاهی و مهارت نرم", scores: { business: 1, data: 1 } }
+    ]
+  },
+  {
+    q: "در آینده بیشتر دوست داری کجا کار کنی؟",
+    options: [
+      { text: "شرکت فناوری یا به صورت دورکار", scores: { tech: 2 } },
+      { text: "استودیو یا آژانس خلاق", scores: { design: 2 } },
+      { text: "مدرسه، کلینیک یا سازمان اجتماعی", scores: { social: 2, education: 1, health: 1 } },
+      { text: "شرکت یا سازمان با ساختار مشخص", scores: { business: 2 } }
+    ]
+  },
+  {
+    q: "کدام ویژگی را در خودت قوی‌تر می‌دانی؟",
+    options: [
+      { text: "منطق و حل مسئله", scores: { tech: 2, engineering: 1, data: 1 } },
+      { text: "خلاقیت و حس زیبایی‌شناسی", scores: { design: 2 } },
+      { text: "همدلی و ارتباط با دیگران", scores: { social: 2, education: 1 } },
+      { text: "نظم و دقت در جزئیات", scores: { business: 1, data: 1 } }
+    ]
+  }
+];
+
+const domainNames = {
+  tech: "فناوری و برنامه‌نویسی",
+  design: "طراحی و خلاقیت بصری",
+  social: "کمک به دیگران و ارتباطات",
+  data: "تحلیل داده و منطق",
+  business: "کسب‌وکار و مدیریت",
+  engineering: "مهندسی و فنی",
+  education: "آموزش و تربیت",
+  health: "سلامت و مراقبت",
+  art: "هنر"
+};
+
+
+// سامانه مسیر - منطق اصلی
+
+let currentQuestion = 0;
+let answers = [];
+let quizScores = {};
+
+// ---------- Navigation ----------
+function showSection(id) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  const section = document.getElementById(id);
+  if (section) section.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
-function closeDetail(){let old=document.getElementById('detailModal');if(old)old.remove();}
 
-function renderFields(){let q=(document.getElementById('fieldSearch')?.value||'').toLowerCase();document.getElementById('fieldCards').innerHTML=fields.filter(f=>f.join(' ').toLowerCase().includes(q)).map(f=>`<article class="card"><h3>${safe(f[0])}</h3><p>${safe(f[1])}</p><p>${safe(fieldExplanations[f[0]]||f[1])}</p><div class="detail"><b>مهارت‌ها:</b> ${safe(f[2])}<br><b>دروس:</b> ${safe(f[3])}<br><b>مقاطع:</b> ${safe(f[4])}<br><b>مشاغل مرتبط:</b> ${safe(f[5])}<br><b>ادامه تحصیل:</b> ${safe(f[6])}<br><b>فرصت‌ها:</b> ${safe(f[7])}<br><b>چالش:</b> ${safe(f[8])}</div></article>`).join('')}
-function fillSelect(id,arr){document.getElementById(id).innerHTML=arr.map(x=>`<option>${safe(x)}</option>`).join('')}
-function selectCompare(n){let a=document.getElementById('cmpA'),b=document.getElementById('cmpB');if(!a.value||a.value===n)a.value=n;else b.value=n;show('compare')}
-function compareJobs(){let a=jobs.find(j=>j[0]===document.getElementById('cmpA').value),b=jobs.find(j=>j[0]===document.getElementById('cmpB').value);if(!a||!b)return;if(a[0]===b[0]){document.getElementById('cmpResult').innerHTML='<p>برای مقایسه، دو شغل متفاوت انتخاب کن.</p>';return;}let h='<div class="grid">';[a,b].forEach(j=>{h+=`<article class="card"><h3>${safe(j[0])}</h3>`;for(let i=2;i<j.length;i++)h+=`<div class="detail"><b>${['شرح','رشته‌ها','مهارت‌ها','ابزار','شروع','فرصت‌ها','مستقل/دورکاری','پیشرفت','منابع'][i-2]}:</b><p>${safe(j[i])}</p></div>`;h+='</article>'});document.getElementById('cmpResult').innerHTML=h+'</div>'}
-function compareFields(){let a=fields.find(f=>f[0]===document.getElementById('cmpF1').value),b=fields.find(f=>f[0]===document.getElementById('cmpF2').value);if(!a||!b)return;if(a[0]===b[0]){document.getElementById('cmpFResult').innerHTML='<p>برای مقایسه، دو رشته متفاوت انتخاب کن.</p>';return;}document.getElementById('cmpFResult').innerHTML=`<div class="grid">${[a,b].map(f=>`<div class="card"><h3>${safe(f[0])}</h3>${f.slice(1).map((v,i)=>`<p><b>${['معرفی','مهارت','دروس','مقاطع','مشاغل','ادامه','فرصت','چالش'][i]}:</b> ${safe(v)}</p>`).join('')}</div>`).join('')}</div>`}
-const quiz=[["کار با ابزارها، دستگاه‌ها یا ساختن چیزها را دوست دارم","فنی"],["از طراحی، تصویر، موسیقی یا خلق آثار لذت می‌برم","هنری"],["تعامل، کمک یا آموزش به دیگران برایم جذاب است","اجتماعی"],["حل مسئله، تحلیل و کار با داده را دوست دارم","تحلیلی"],["هماهنگی گروه، برنامه‌ریزی و تصمیم‌گیری را دوست دارم","مدیریتی"],["پژوهش درباره طبیعت، بدن یا علوم برایم جذاب است","پژوهشی"],["از یادگیری فناوری‌ها و نرم‌افزارهای تازه لذت می‌برم","فنی"],["ایده‌پردازی و ساخت محتوا را دوست دارم","هنری"],["گفت‌وگو، همکاری و شنیدن دیدگاه دیگران برایم مهم است","اجتماعی"],["با جدول، الگو و اطلاعات عددی راحت هستم","تحلیلی"],["تنظیم کارها، هدف‌گذاری و پیگیری پیشرفت را دوست دارم","مدیریتی"],["مشاهده، آزمایش و پرسیدن چرایی پدیده‌ها برایم جذاب است","پژوهشی"]];
-function buildQuiz(){const choices=[['اصلاً علاقه ندارم',1],['کم',2],['تاحدی',3],['زیاد',4],['خیلی زیاد',5]];document.getElementById('quizBody').innerHTML=quiz.map((q,i)=>`<div class="quizq"><p>${q[0]}</p><div class="quiz-options">${choices.map(([label,value])=>`<label><input style="width:auto" type="radio" name="q${i}" value="${value}"> ${label}</label>`).join('')}</div></div>`).join('')}
-function scoreQuiz(){let sums={فنی:0,هنری:0,اجتماعی:0,تحلیلی:0,مدیریتی:0,پژوهشی:0},count={},answered=0;quiz.forEach((q,i)=>{let v=document.querySelector(`input[name="q${i}"]:checked`);if(v){answered++;sums[q[1]]+=Number(v.value);count[q[1]]=(count[q[1]]||0)+1}});if(answered!==quiz.length){document.getElementById('quizResult').innerHTML='<p>برای محاسبه درست نتیجه، لطفاً به هر ۱۲ پرسش پاسخ بده.</p>';return}let sorted=Object.entries(sums).sort((a,b)=>b[1]-a[1]);let mapping={'فنی':'فناوری، مهندسی، شبکه و نرم‌افزار','هنری':'گرافیک، معماری، رسانه و طراحی','اجتماعی':'آموزش، سلامت، منابع انسانی و خدمات','تحلیلی':'داده، آمار، حسابداری و پژوهش','مدیریتی':'مدیریت، فروش، پروژه و کسب‌وکار','پژوهشی':'علوم، محیط‌زیست، آزمایشگاه و پژوهش'};document.getElementById('quizResult').innerHTML=`<div class="panel"><h3>حوزه‌های پیشنهادی برای بررسی</h3>${sorted.slice(0,3).map(s=>`<p><span class="tag">${s[0]}</span> ${mapping[s[0]]}</p>`).join('')}<p class="notice">این نتیجه قطعی نیست. علاقه‌ها ممکن است تغییر کنند؛ پیشنهادها را با تجربه، گفت‌وگو، تحقیق و مشاور تحصیلی بررسی کن.</p></div>`}
-function init(){document.getElementById('jobCount').textContent=jobs.length.toLocaleString('fa-IR');document.getElementById('fieldCount').textContent=fields.length.toLocaleString('fa-IR');let cat=document.getElementById('jobCat');cat.innerHTML='<option value="">همه حوزه‌ها</option>'+cats.map(c=>`<option>${safe(c)}</option>`).join('');renderJobs();renderFields();fillSelect('cmpA',jobs.map(j=>j[0]));fillSelect('cmpB',jobs.map(j=>j[0]));fillSelect('cmpF1',fields.map(f=>f[0]));fillSelect('cmpF2',fields.map(f=>f[0]));if(jobs.length>1)document.getElementById('cmpB').selectedIndex=1;if(fields.length>1)document.getElementById('cmpF2').selectedIndex=1;buildQuiz()}
-init();
-</script></body></html>
+function toggleMobileMenu() {
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+
+// ---------- Render Jobs ----------
+function renderJobs(filter = 'all') {
+  const grid = document.getElementById('jobsGrid');
+  const filtered = filter === 'all' ? jobs : jobs.filter(j => j.category === filter);
+  
+  grid.innerHTML = filtered.map(job => `
+    <div class="card" onclick="showJobDetail('${job.id}')">
+      <span class="card-category">${job.category}</span>
+      <h3>${job.title}</h3>
+      <p>${job.short}</p>
+    </div>
+  `).join('');
+}
+
+function showJobDetail(id) {
+  const job = jobs.find(j => j.id === id);
+  if (!job) return;
+
+  const content = document.getElementById('jobDetailContent');
+  content.innerHTML = `
+    <div class="job-header">
+      <h1>${job.title}</h1>
+      <p>${job.description}</p>
+      <div class="job-meta">
+        <span>${job.category}</span>
+        <span>دورکاری: ${job.remote}</span>
+        <span>مستقل: ${job.independent}</span>
+      </div>
+    </div>
+
+    <div class="detail-grid">
+      <div class="detail-card">
+        <h3>مهارت‌های موردنیاز</h3>
+        <ul>${job.skills.map(s => `<li>${s}</li>`).join('')}</ul>
+      </div>
+      <div class="detail-card">
+        <h3>ابزارها و نرم‌افزارها</h3>
+        <ul>${job.tools.map(t => `<li>${t}</li>`).join('')}</ul>
+      </div>
+      <div class="detail-card">
+        <h3>رشته‌های مرتبط</h3>
+        <ul>${job.relatedFields.map(f => `<li>${f}</li>`).join('')}</ul>
+      </div>
+      <div class="detail-card">
+        <h3>شرایط ورود</h3>
+        <p>${job.entry}</p>
+      </div>
+      <div class="detail-card">
+        <h3>وضعیت بازار کار</h3>
+        <p>${job.market}</p>
+      </div>
+      <div class="detail-card">
+        <h3>مسیر پیشرفت شغلی</h3>
+        <p>${job.path}</p>
+      </div>
+      <div class="detail-card full">
+        <h3>چالش‌های شغل</h3>
+        <ul>${job.challenges.map(c => `<li>${c}</li>`).join('')}</ul>
+      </div>
+    </div>
+
+    <div class="roadmap">
+      <h3>نقشه ورود به شغل — مسیر قدم‌به‌قدم</h3>
+      ${job.roadmap.map((step, i) => `
+        <div class="roadmap-step">
+          <div class="step-num">${i + 1}</div>
+          <div class="step-content">
+            <h4>${step.title}</h4>
+            <p>${step.desc}</p>
+          </div>
+        </div>
+      `).join('')}
+    </div>
+
+    <div class="detail-card" style="margin-top:20px">
+      <h3>منبع اطلاعات</h3>
+      <p style="font-size:13px;color:#5a6b6b">${job.sources}</p>
+      <p style="font-size:12px;color:#888;margin-top:8px">توجه: این اطلاعات جهت راهنمایی اولیه است. برای تصمیم‌گیری نهایی منابع به‌روز و مشاوره تخصصی را بررسی کنید.</p>
+    </div>
+  `;
+  showSection('job-detail');
+}
+
+// ---------- Render Fields ----------
+function renderFields() {
+  const grid = document.getElementById('fieldsGrid');
+  grid.innerHTML = fields.map(field => `
+    <div class="card" onclick="showFieldDetail('${field.id}')">
+      <span class="card-category">رشته تحصیلی</span>
+      <h3>${field.title}</h3>
+      <p>${field.short}</p>
+    </div>
+  `).join('');
+}
+
+function showFieldDetail(id) {
+  const field = fields.find(f => f.id === id);
+  if (!field) return;
+
+  const content = document.getElementById('fieldDetailContent');
+  content.innerHTML = `
+    <div class="job-header">
+      <h1>${field.title}</h1>
+      <p>${field.description}</p>
+    </div>
+
+    <div class="detail-grid">
+      <div class="detail-card">
+        <h3>زمینه‌های تخصصی</h3>
+        <ul>${field.specialties.map(s => `<li>${s}</li>`).join('')}</ul>
+      </div>
+      <div class="detail-card">
+        <h3>مهارت‌های موردنیاز</h3>
+        <ul>${field.skills.map(s => `<li>${s}</li>`).join('')}</ul>
+      </div>
+      <div class="detail-card">
+        <h3>دروس اصلی</h3>
+        <ul>${field.mainCourses.map(c => `<li>${c}</li>`).join('')}</ul>
+      </div>
+      <div class="detail-card">
+        <h3>مقاطع تحصیلی</h3>
+        <ul>${field.degrees.map(d => `<li>${d}</li>`).join('')}</ul>
+      </div>
+      <div class="detail-card">
+        <h3>مشاغل مرتبط</h3>
+        <ul>${field.relatedJobs.map(j => `<li>${j}</li>`).join('')}</ul>
+      </div>
+      <div class="detail-card">
+        <h3>فرصت ادامه تحصیل</h3>
+        <p>${field.furtherStudy}</p>
+      </div>
+      <div class="detail-card">
+        <h3>مزایا</h3>
+        <ul>${field.pros.map(p => `<li>${p}</li>`).join('')}</ul>
+      </div>
+      <div class="detail-card">
+        <h3>چالش‌ها</h3>
+        <ul>${field.cons.map(c => `<li>${c}</li>`).join('')}</ul>
+      </div>
+    </div>
+    <div class="detail-card">
+      <h3>فرصت‌های شغلی</h3>
+      <p>${field.jobOpportunities}</p>
+      <p style="font-size:12px;color:#888;margin-top:10px">منبع: ${field.sources}</p>
+    </div>
+  `;
+  showSection('field-detail');
+}
+
+// ---------- Filters ----------
+document.addEventListener('click', (e) => {
+  if (e.target.classList.contains('filter-btn')) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    e.target.classList.add('active');
+    renderJobs(e.target.dataset.filter);
+  }
+});
+
+// ---------- Search ----------
+function handleGlobalSearch(e) {
+  if (e && e.key && e.key !== 'Enter') return;
+  const q = document.getElementById('globalSearch').value.trim().toLowerCase();
+  const results = document.getElementById('searchResults');
+  if (!q) {
+    results.innerHTML = '';
+    return;
+  }
+
+  const jobResults = jobs.filter(j => 
+    j.title.includes(q) || j.short.includes(q) || j.category.includes(q)
+  );
+  const fieldResults = fields.filter(f => 
+    f.title.includes(q) || f.short.includes(q)
+  );
+
+  let html = '';
+  jobResults.forEach(j => {
+    html += `<div class="search-item" onclick="showJobDetail('${j.id}')">
+      <strong>${j.title}</strong> <span>شغل</span>
+    </div>`;
+  });
+  fieldResults.forEach(f => {
+    html += `<div class="search-item" onclick="showFieldDetail('${f.id}')">
+      <strong>${f.title}</strong> <span>رشته</span>
+    </div>`;
+  });
+
+  results.innerHTML = html || '<p style="text-align:center;color:#888">نتیجه‌ای یافت نشد</p>';
+}
+
+// ---------- Quiz ----------
+function startQuiz() {
+  currentQuestion = 0;
+  answers = [];
+  quizScores = {};
+  document.getElementById('quizStart').style.display = 'none';
+  document.getElementById('quizResult').style.display = 'none';
+  document.getElementById('quizQuestions').style.display = 'block';
+  showQuestion();
+}
+
+function showQuestion() {
+  const q = quizQuestions[currentQuestion];
+  const box = document.getElementById('questionBox');
+  
+  box.innerHTML = `
+    <h3>${q.q}</h3>
+    ${q.options.map((opt, i) => `
+      <button class="option ${answers[currentQuestion] === i ? 'selected' : ''}" 
+              onclick="selectOption(${i})">${opt.text}</button>
+    `).join('')}
+  `;
+
+  const progress = ((currentQuestion + 1) / quizQuestions.length) * 100;
+  document.getElementById('progressFill').style.width = progress + '%';
+  document.getElementById('progressText').textContent = `سؤال ${currentQuestion + 1} از ${quizQuestions.length}`;
+  
+  document.getElementById('prevBtn').disabled = currentQuestion === 0;
+  document.getElementById('nextBtn').textContent = 
+    currentQuestion === quizQuestions.length - 1 ? 'مشاهده نتیجه' : 'بعدی';
+}
+
+function selectOption(index) {
+  answers[currentQuestion] = index;
+  showQuestion();
+}
+
+function prevQuestion() {
+  if (currentQuestion > 0) {
+    currentQuestion--;
+    showQuestion();
+  }
+}
+
+function nextQuestion() {
+  if (answers[currentQuestion] === undefined) {
+    alert('لطفاً یکی از گزینه‌ها را انتخاب کنید');
+    return;
+  }
+
+  if (currentQuestion < quizQuestions.length - 1) {
+    currentQuestion++;
+    showQuestion();
+  } else {
+    calculateResult();
+  }
+}
+
+function calculateResult() {
+  quizScores = {};
+  answers.forEach((ansIndex, qIndex) => {
+    const scores = quizQuestions[qIndex].options[ansIndex].scores;
+    for (const [domain, val] of Object.entries(scores)) {
+      quizScores[domain] = (quizScores[domain] || 0) + val;
+    }
+  });
+
+  const sorted = Object.entries(quizScores)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 4);
+
+  const maxScore = sorted[0] ? sorted[0][1] : 1;
+
+  let html = `
+    <h3>نتیجه آزمون علاقه‌سنجی</h3>
+    <p style="margin-bottom:16px;color:#5a6b6b">این نتیجه صرفاً برای خودشناسی اولیه است و تعیین‌کننده قطعی رشته یا شغل شما نیست.</p>
+    <div class="result-domains">
+  `;
+
+  sorted.forEach(([domain, score]) => {
+    const percent = Math.round((score / maxScore) * 100);
+    html += `
+      <div class="domain-card">
+        <div>
+          <strong>${domainNames[domain] || domain}</strong>
+          <div style="font-size:12px;color:#5a6b6b">امتیاز نسبی</div>
+        </div>
+        <div class="score-bar">
+          <div class="score-fill" style="width:${percent}%"></div>
+        </div>
+      </div>
+    `;
+  });
+
+  html += `</div>
+    <p style="margin-top:20px"><strong>پیشنهاد:</strong> حوزه‌های بالا را در بخش مشاغل و رشته‌ها بیشتر بررسی کنید و با نقشه ورود هر شغل آشنا شوید.</p>
+    <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
+      <button class="btn btn-primary" onclick="showSection('jobs')">مشاهده مشاغل</button>
+      <button class="btn btn-primary" style="background:#14A3A8" onclick="startQuiz()">آزمون مجدد</button>
+    </div>
+  `;
+
+  document.getElementById('quizQuestions').style.display = 'none';
+  document.getElementById('quizResult').style.display = 'block';
+  document.getElementById('quizResult').innerHTML = html;
+}
+
+// ---------- Compare ----------
+function initCompareSelects() {
+  const options = [
+    ...jobs.map(j => `<option value="job-${j.id}">${j.title} (شغل)</option>`),
+    ...fields.map(f => `<option value="field-${f.id}">${f.title} (رشته)</option>`)
+  ].join('');
+  
+  document.getElementById('compare1').innerHTML = '<option value="">انتخاب کنید</option>' + options;
+  document.getElementById('compare2').innerHTML = '<option value="">انتخاب کنید</option>' + options;
+}
+
+function runCompare() {
+  const v1 = document.getElementById('compare1').value;
+  const v2 = document.getElementById('compare2').value;
+  const result = document.getElementById('compareResult');
+
+  if (!v1 || !v2) {
+    alert('لطفاً دو مورد را انتخاب کنید');
+    return;
+  }
+  if (v1 === v2) {
+    alert('دو مورد متفاوت انتخاب کنید');
+    return;
+  }
+
+  const getItem = (val) => {
+    const [type, id] = val.split('-');
+    if (type === 'job') return { type: 'شغل', data: jobs.find(j => j.id === id) };
+    return { type: 'رشته', data: fields.find(f => f.id === id) };
+  };
+
+  const item1 = getItem(v1);
+  const item2 = getItem(v2);
+
+  if (!item1.data || !item2.data) return;
+
+  const isJob = (item) => item.type === 'شغل';
+
+  let rows = `
+    <tr><th>مورد مقایسه</th><th>${item1.data.title}</th><th>${item2.data.title}</th></tr>
+    <tr><td>نوع</td><td>${item1.type}</td><td>${item2.type}</td></tr>
+  `;
+
+  if (isJob(item1) && isJob(item2)) {
+    rows += `
+      <tr><td>دسته‌بندی</td><td>${item1.data.category}</td><td>${item2.data.category}</td></tr>
+      <tr><td>دورکاری</td><td>${item1.data.remote}</td><td>${item2.data.remote}</td></tr>
+      <tr><td>فعالیت مستقل</td><td>${item1.data.independent}</td><td>${item2.data.independent}</td></tr>
+      <tr><td>مسیر پیشرفت</td><td>${item1.data.path}</td><td>${item2.data.path}</td></tr>
+      <tr><td>مهارت‌های کلیدی</td><td>${item1.data.skills.slice(0,3).join('، ')}</td><td>${item2.data.skills.slice(0,3).join('، ')}</td></tr>
+    `;
+  } else if (!isJob(item1) && !isJob(item2)) {
+    rows += `
+      <tr><td>مشاغل مرتبط</td><td>${item1.data.relatedJobs.slice(0,3).join('، ')}</td><td>${item2.data.relatedJobs.slice(0,3).join('، ')}</td></tr>
+      <tr><td>مزایا</td><td>${item1.data.pros.join('، ')}</td><td>${item2.data.pros.join('، ')}</td></tr>
+      <tr><td>چالش‌ها</td><td>${item1.data.cons.join('، ')}</td><td>${item2.data.cons.join('، ')}</td></tr>
+    `;
+  } else {
+    rows += `<tr><td colspan="3" style="text-align:center;color:#888">برای مقایسه دقیق‌تر دو شغل یا دو رشته را با هم انتخاب کنید</td></tr>`;
+  }
+
+  result.innerHTML = `<table class="compare-table">${rows}</table>`;
+}
+
+// ---------- Init ----------
+document.addEventListener('DOMContentLoaded', () => {
+  renderJobs();
+  renderFields();
+  initCompareSelects();
+});
+
+  </script>
+</body>
+</html>
